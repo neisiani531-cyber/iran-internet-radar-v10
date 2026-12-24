@@ -56,7 +56,7 @@ The new CI tests:
 4. Verify that 39 speed and 243 port fractional values are quarantined.
 5. Verify the migration remains shadow-only.
 
-Final CI: **63 passed, 0 failed** (5 existing warnings). All 48 fixed-access migration bundles passed V2 schema validation and source-value reconciliation tests. Workflow: https://github.com/neisiani531-cyber/iran-internet-radar-v10/actions/runs/51609833131
+Final CI after the geography-ID and port-consistency controls: **63 passed, 0 failed** (5 existing warnings). All 48 fixed-access migration bundles passed V2 schema validation and source-value reconciliation tests. Workflow: https://github.com/neisiani531-cyber/iran-internet-radar-v10/actions/runs/51610965288
 
 ## 5. Boundaries and next work
 This is not a production migration. No dashboard/API output, V1 data, or default-branch files were changed.
