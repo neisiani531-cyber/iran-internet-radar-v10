@@ -32,3 +32,6 @@ Physical page 27 is headed “سرعت انتقال داده مشترکین در
 
 ## Machine-readable correction register
 See `data/quality-overrides/CRA57_130_VISUAL_QA_CORRECTIONS.json`.
+
+## Automated validation
+The correction register, canonical catalog, legacy-lineage preservation, page-27 throughput semantics and 130-row visual-QA matrix are covered by regression tests. CI: **66 passed, 0 failed** (5 warnings), workflow run `51616032115`.
