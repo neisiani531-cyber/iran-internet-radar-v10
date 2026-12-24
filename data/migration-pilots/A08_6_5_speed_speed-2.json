@@ -943,7 +943,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R4",
         "name": "های وب"
       },
       "population": {
@@ -988,7 +988,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R4",
         "name": "های وب"
       },
       "population": {
@@ -1033,7 +1033,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R4",
         "name": "های وب"
       },
       "population": {
@@ -1078,7 +1078,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R5",
         "name": "لایزر"
       },
       "population": {
@@ -1123,7 +1123,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R5",
         "name": "لایزر"
       },
       "population": {
@@ -1168,7 +1168,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R5",
         "name": "لایزر"
       },
       "population": {
@@ -1213,7 +1213,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R6",
         "name": "پارسان لین ارتباطات"
       },
       "population": {
@@ -1258,7 +1258,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R6",
         "name": "پارسان لین ارتباطات"
       },
       "population": {
@@ -1303,7 +1303,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R6",
         "name": "پارسان لین ارتباطات"
       },
       "population": {
@@ -1348,7 +1348,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R7",
         "name": "شاتل"
       },
       "population": {
@@ -1393,7 +1393,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R7",
         "name": "شاتل"
       },
       "population": {
@@ -1438,7 +1438,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R7",
         "name": "شاتل"
       },
       "population": {
@@ -1483,7 +1483,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R8",
         "name": "پیشگامان"
       },
       "population": {
@@ -1528,7 +1528,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R8",
         "name": "پیشگامان"
       },
       "population": {
@@ -1573,7 +1573,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R8",
         "name": "پیشگامان"
       },
       "population": {
@@ -1618,7 +1618,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R9",
         "name": "صبانت"
       },
       "population": {
@@ -1663,7 +1663,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R9",
         "name": "صبانت"
       },
       "population": {
@@ -1708,7 +1708,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R9",
         "name": "صبانت"
       },
       "population": {
@@ -1753,7 +1753,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R10",
         "name": "رهام داتک(رایتل)"
       },
       "population": {
@@ -1798,7 +1798,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R10",
         "name": "رهام داتک(رایتل)"
       },
       "population": {
@@ -1843,7 +1843,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R10",
         "name": "رهام داتک(رایتل)"
       },
       "population": {
@@ -1888,7 +1888,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R11",
         "name": "آسیاتک"
       },
       "population": {
@@ -1933,7 +1933,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R11",
         "name": "آسیاتک"
       },
       "population": {
@@ -1978,7 +1978,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R11",
         "name": "آسیاتک"
       },
       "population": {
@@ -2023,7 +2023,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R12",
         "name": "فن آوا"
       },
       "population": {
@@ -2068,7 +2068,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R12",
         "name": "فن آوا"
       },
       "population": {
@@ -2113,7 +2113,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R12",
         "name": "فن آوا"
       },
       "population": {
@@ -2158,7 +2158,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R13",
         "name": "حلماگستر خاورمیانه"
       },
       "population": {
@@ -2203,7 +2203,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R13",
         "name": "حلماگستر خاورمیانه"
       },
       "population": {
@@ -2248,7 +2248,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R13",
         "name": "حلماگستر خاورمیانه"
       },
       "population": {
@@ -2293,7 +2293,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R14",
         "name": "مبنا"
       },
       "population": {
@@ -2338,7 +2338,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R14",
         "name": "مبنا"
       },
       "population": {
@@ -2383,7 +2383,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R14",
         "name": "مبنا"
       },
       "population": {
@@ -2428,7 +2428,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R15",
         "name": "فناپ"
       },
       "population": {
@@ -2473,7 +2473,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R15",
         "name": "فناپ"
       },
       "population": {
@@ -2518,7 +2518,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R15",
         "name": "فناپ"
       },
       "population": {
@@ -2563,7 +2563,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R16",
         "name": "رسپینا"
       },
       "population": {
@@ -2608,7 +2608,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R16",
         "name": "رسپینا"
       },
       "population": {
@@ -2653,7 +2653,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R16",
         "name": "رسپینا"
       },
       "population": {
@@ -2698,7 +2698,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R17",
         "name": "فرزانگان پارس"
       },
       "population": {
@@ -2743,7 +2743,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R17",
         "name": "فرزانگان پارس"
       },
       "population": {
@@ -2788,7 +2788,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R17",
         "name": "فرزانگان پارس"
       },
       "population": {
@@ -2833,7 +2833,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R18",
         "name": "افرانت"
       },
       "population": {
@@ -2878,7 +2878,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R18",
         "name": "افرانت"
       },
       "population": {
@@ -2923,7 +2923,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R18",
         "name": "افرانت"
       },
       "population": {
@@ -2968,7 +2968,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R19",
         "name": "ارتباطات ثابت پارسیان"
       },
       "population": {
@@ -3013,7 +3013,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R19",
         "name": "ارتباطات ثابت پارسیان"
       },
       "population": {
@@ -3058,7 +3058,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R19",
         "name": "ارتباطات ثابت پارسیان"
       },
       "population": {
@@ -3103,7 +3103,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R20",
         "name": "رایتل"
       },
       "population": {
@@ -3148,7 +3148,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R20",
         "name": "رایتل"
       },
       "population": {
@@ -3193,7 +3193,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R20",
         "name": "رایتل"
       },
       "population": {
@@ -3238,7 +3238,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R21",
         "name": "مبین نت"
       },
       "population": {
@@ -3283,7 +3283,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R21",
         "name": "مبین نت"
       },
       "population": {
@@ -3328,7 +3328,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R21",
         "name": "مبین نت"
       },
       "population": {
@@ -3373,7 +3373,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R22",
         "name": "مخابرات"
       },
       "population": {
@@ -3418,7 +3418,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R22",
         "name": "مخابرات"
       },
       "population": {
@@ -3463,7 +3463,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R22",
         "name": "مخابرات"
       },
       "population": {
@@ -3508,7 +3508,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R23",
         "name": "ایرانسل"
       },
       "population": {
@@ -3553,7 +3553,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R23",
         "name": "ایرانسل"
       },
       "population": {
@@ -3598,7 +3598,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R23",
         "name": "ایرانسل"
       },
       "population": {
@@ -3643,7 +3643,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R24",
         "name": "فرابرد داده‌های ایرانیان(فناپ)"
       },
       "population": {
@@ -3688,7 +3688,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R24",
         "name": "فرابرد داده‌های ایرانیان(فناپ)"
       },
       "population": {
@@ -3733,7 +3733,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R24",
         "name": "فرابرد داده‌های ایرانیان(فناپ)"
       },
       "population": {
@@ -3778,7 +3778,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R25",
         "name": "رسانه مهروطن"
       },
       "population": {
@@ -3823,7 +3823,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R25",
         "name": "رسانه مهروطن"
       },
       "population": {
@@ -3868,7 +3868,7 @@
       },
       "geography": {
         "level": "OPERATOR",
-        "code": "OP-UNKNOWN",
+        "code": "OP-SPEED-2-R25",
         "name": "رسانه مهروطن"
       },
       "population": {
