@@ -326,7 +326,7 @@ def test_cra57_original_pdf_recovery_and_visual_qa_register_is_consistent():
     assert corrections["source"]["byte_size"] == 2518778
     assert corrections["source"]["sha256"] == "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210"
     reviewed = [x for x in matrix["indicators"] if x.get("visual_qa_evidence", {}).get("audit_id") == "A08.6.6-CRA57-PDF-RECOVERY"]
-    assert len(reviewed) == 72
+    assert len(reviewed) == 130
     sat = next(x for x in reviewed if x["id"] == "CRA57-SAT-MHZ")
     assert sat["verified_value"] == 32.01
     assert sat["transcribed_value"] == 320.01
