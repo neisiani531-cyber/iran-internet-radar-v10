@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/neisiani531-cyber/iran-internet-radar-v10/blob/main/packages/contracts/v2/indicator.schema.json",
+  "title": "Radar Indicator Definition v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "indicator_id",
+    "name",
+    "concept",
+    "value_kind",
+    "unit",
+    "measurement",
+    "periodicity",
+    "aggregation",
+    "comparability",
+    "status",
+    "version"
+  ],
+  "properties": {
+    "indicator_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "concept": {
+      "type": "string",
+      "minLength": 1
+    },
+    "domain": {
+      "type": "string"
+    },
+    "definition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "value_kind": {
+      "enum": [
+        "COUNT",
+        "RATIO",
+        "PERCENTAGE",
+        "RATE",
+        "DURATION",
+        "SPEED",
+        "LATENCY",
+        "CURRENCY",
+        "INDEX",
+        "CATEGORY",
+        "BOOLEAN",
+        "TEXT",
+        "OTHER"
+      ]
+    },
+    "unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "measurement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "numerator_definition",
+        "denominator_rule",
+        "population_rule"
+      ],
+      "properties": {
+        "numerator_definition": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "denominator_rule": {
+          "type": "string"
+        },
+        "population_rule": {
+          "type": "string"
+        },
+        "inclusion_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "exclusion_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "collection_method": {
+          "type": "string"
+        }
+      }
+    },
+    "periodicity": {
+      "enum": [
+        "REALTIME",
+        "HOURLY",
+        "DAILY",
+        "WEEKLY",
+        "MONTHLY",
+        "QUARTERLY",
+        "ANNUAL",
+        "EVENT_BASED",
+        "IRREGULAR",
+        "UNKNOWN"
+      ]
+    },
+    "aggregation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "method",
+        "rollup_allowed"
+      ],
+      "properties": {
+        "method": {
+          "enum": [
+            "SUM",
+            "MEAN",
+            "WEIGHTED_MEAN",
+            "MEDIAN",
+            "RATE_FROM_COUNTS",
+            "END_OF_PERIOD",
+            "MAX",
+            "MIN",
+            "LATEST",
+            "NONE",
+            "CUSTOM",
+            "NOT_DEFINED"
+          ]
+        },
+        "weighting_variable": {
+          "type": "string"
+        },
+        "rollup_allowed": {
+          "type": "boolean"
+        },
+        "rollup_constraints": {
+          "type": "string"
+        },
+        "deduplication_key": {
+          "type": "string"
+        }
+      }
+    },
+    "directionality": {
+      "enum": [
+        "HIGHER_BETTER",
+        "LOWER_BETTER",
+        "TARGET_RANGE",
+        "CONTEXT_ONLY",
+        "NOT_APPLICABLE",
+        "UNKNOWN"
+      ]
+    },
+    "comparability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cross_period",
+        "cross_geography",
+        "cross_source"
+      ],
+      "properties": {
+        "cross_period": {
+          "enum": [
+            "COMPARABLE",
+            "CONDITIONALLY_COMPARABLE",
+            "NOT_COMPARABLE",
+            "UNKNOWN"
+          ]
+        },
+        "cross_geography": {
+          "enum": [
+            "COMPARABLE",
+            "CONDITIONALLY_COMPARABLE",
+            "NOT_COMPARABLE",
+            "UNKNOWN"
+          ]
+        },
+        "cross_source": {
+          "enum": [
+            "COMPARABLE",
+            "CONDITIONALLY_COMPARABLE",
+            "NOT_COMPARABLE",
+            "UNKNOWN"
+          ]
+        },
+        "breaks_in_series": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "source_requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "known_limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "enum": [
+        "DRAFT",
+        "ACTIVE",
+        "DEPRECATED",
+        "RETIRED"
+      ]
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "effective_from": {
+      "type": "string",
+      "format": "date"
+    },
+    "supersedes_indicator_id": {
+      "type": "string"
+    }
+  }
+}
