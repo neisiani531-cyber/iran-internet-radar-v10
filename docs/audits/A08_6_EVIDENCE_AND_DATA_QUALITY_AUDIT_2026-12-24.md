@@ -9,7 +9,7 @@ Read-only inspection of committed source assets, schemas, audit matrices, data s
 ## Executive findings
 
 ### 1. CRA57 official indicator inventory: 130 candidates, zero admitted for decision use
-The indicator-to-UI matrix contains 130 entries across eight groups (overview 16, fixed 18, services 16, reach 5, mobile 54, quality 8, citizen 3, other 10). All 130 remain candidates rather than admitted decision-grade observations. The recovered 28-page PDF has SHA-256 `3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210`. Seven pages (3, 5, 10, 11, 14, 19, 27), covering 72 indicators, have now been manually image-reviewed. The remaining 58 indicators still require visual review. One confirmed transcription error is recorded: `CRA57-SAT-MHZ` is 32.01 MHz on page 19, not 320.01 MHz. Six page-27 legacy IDs named `ping3g`/`ping4g` are actually download-throughput measures in Mbps, not latency.
+The indicator-to-UI matrix contains 130 entries across eight groups (overview 16, fixed 18, services 16, reach 5, mobile 54, quality 8, citizen 3, other 10). All 130 remain candidates rather than admitted decision-grade observations. The recovered 28-page PDF has SHA-256 `3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210`. All 18 physical pages cited by the inventory (3, 4, 5, 6, 10, 11, 12, 13, 14, 18, 19, 22, 23, 24, 25, 26, 27, 28), covering all 130 indicators, have now been manually image-reviewed. The text layer directly matched 102 values; visual review of the remaining 28 confirmed 27 and identified one transcription error. All 130 values now have page-image QA; definition, denominator, method and period admission remains outstanding. One confirmed transcription error is recorded: `CRA57-SAT-MHZ` is 32.01 MHz on page 19, not 320.01 MHz. Six page-27 legacy IDs named `ping3g`/`ping4g` are actually download-throughput measures in Mbps, not latency.
 
 Only 24/130 have denominator_documented=true; 106/130 do not. All 130 have direct-row UI catalog coverage, but UI coverage is not evidence admission. Even the 72 visually reviewed rows remain blocked from decision-grade use until period, unit, denominator and method are reviewed. API-per-indicator verification is still not done.
 
@@ -39,7 +39,7 @@ The public source-admission register has 19 source families and is dated 2026-10
 
 ## Decisions for A08.6
 1. Preserve all original source values and extracted assets. Apply only traceable, source-backed corrections through the correction register; do not overwrite raw lineage.
-2. Keep the 130 CRA57 rows visible only with explicit validation labels. Seven pages / 72 indicators have image review; 58 indicators remain pending. Keep all 130 blocked from decision-grade use until definition, denominator and method review.
+2. Keep the 130 CRA57 rows visible only with explicit validation labels. All 130 indicators have page-image review; definition, denominator, method and period admission remains pending. Keep all 130 blocked from decision-grade use until definition, denominator and method review.
 3. Keep all six workbook snapshots and hashes, but label their origin and verification status; move raw workbooks into controlled private evidence custody before claiming reproducibility.
 4. Quarantine all 243 fractional port values (234 provincial + 9 national-total) from decision-grade aggregation pending source formula review.
 5. Flag 86 port rows where active exceeds installed (51 provider-level and 35 aggregate-layer pairs), affecting 172 observations; retain as CONFLICTED pending original workbook review.
