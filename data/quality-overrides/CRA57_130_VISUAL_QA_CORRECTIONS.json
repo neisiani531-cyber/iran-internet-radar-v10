@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0.0",
+  "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+  "source": {
+    "source_id": "SRC-CRA57-1405-SPRING-ORIGINAL-PDF",
+    "title": "گزارش شاخص‌های آماری بخش ارتباطات و فناوری اطلاعات؛ بهار ۱۴۰۵؛ شماره ۵۷",
+    "publisher": "سازمان تنظیم مقررات و ارتباطات رادیویی",
+    "pages": 28,
+    "created_at_utc": "2026-08-23T11:18:21Z",
+    "recovered_from": {
+      "legacy_asset": "iran_internet_radar_v9.html",
+      "embedded_data_uri": "data:application/pdf;base64",
+      "recovery_method": "Extracted embedded PDF data URI without modifying decoded bytes"
+    },
+    "byte_size": 2518778,
+    "sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+    "integrity_status": "VERIFIED_HASH_OF_RECOVERED_BYTES",
+    "original_standalone_pdf_in_git": false
+  },
+  "visual_qa": {
+    "reviewed_physical_pages": [
+      3,
+      5,
+      10,
+      11,
+      14,
+      19,
+      27
+    ],
+    "indicators_on_reviewed_pages": 72,
+    "page_image_review": "MANUAL_VISUAL_REVIEW",
+    "other_pages": "NOT_YET_VISUALLY_REVIEWED",
+    "note": "Text-layer numeric search found 102/130 values on cited pages. The 28 numeric-search misses were concentrated on the seven manually rendered pages; page images were inspected to distinguish extraction/layout misses from transcription errors. This is not a full visual approval of all 130 indicators."
+  },
+  "corrections": [
+    {
+      "indicator_id": "CRA57-SAT-MHZ",
+      "source_page": 19,
+      "unit": "MHz",
+      "transcribed_value": 320.01,
+      "verified_source_value": 32.01,
+      "correction_type": "DECIMAL_PLACE_VALUE_TRANSCRIPTION_ERROR",
+      "evidence": "The original page 19 table visibly reports ۳۲/۰۱ MHz. The extracted inventory reports 320.01.",
+      "status": "CONFIRMED_CORRECTION_REQUIRED",
+      "allowed_use": "Use 32.01 only after the canonical data row is corrected and the correction is propagated with provenance."
+    },
+    {
+      "indicator_id": "CRA57-MCI-ping3g",
+      "legacy_identifier": "ping3g",
+      "canonical_measure": "download_throughput_3g",
+      "operator": "MCI",
+      "generation": "3G",
+      "source_page": 27,
+      "unit": "Mbps",
+      "semantic_correction": "The original page heading identifies data-transfer/download speed (سرعت انتقال داده), not ping/RTT. Preserve numeric values; do not interpret these fields as latency.",
+      "status": "CONFIRMED_SEMANTIC_LABEL_CORRECTION_REQUIRED"
+    },
+    {
+      "indicator_id": "CRA57-MCI-ping4g",
+      "legacy_identifier": "ping4g",
+      "canonical_measure": "download_throughput_4g",
+      "operator": "MCI",
+      "generation": "4G",
+      "source_page": 27,
+      "unit": "Mbps",
+      "semantic_correction": "The original page heading identifies data-transfer/download speed (سرعت انتقال داده), not ping/RTT. Preserve numeric values; do not interpret these fields as latency.",
+      "status": "CONFIRMED_SEMANTIC_LABEL_CORRECTION_REQUIRED"
+    },
+    {
+      "indicator_id": "CRA57-MTN-ping3g",
+      "legacy_identifier": "ping3g",
+      "canonical_measure": "download_throughput_3g",
+      "operator": "MTN",
+      "generation": "3G",
+      "source_page": 27,
+      "unit": "Mbps",
+      "semantic_correction": "The original page heading identifies data-transfer/download speed (سرعت انتقال داده), not ping/RTT. Preserve numeric values; do not interpret these fields as latency.",
+      "status": "CONFIRMED_SEMANTIC_LABEL_CORRECTION_REQUIRED"
+    },
+    {
+      "indicator_id": "CRA57-MTN-ping4g",
+      "legacy_identifier": "ping4g",
+      "canonical_measure": "download_throughput_4g",
+      "operator": "MTN",
+      "generation": "4G",
+      "source_page": 27,
+      "unit": "Mbps",
+      "semantic_correction": "The original page heading identifies data-transfer/download speed (سرعت انتقال داده), not ping/RTT. Preserve numeric values; do not interpret these fields as latency.",
+      "status": "CONFIRMED_SEMANTIC_LABEL_CORRECTION_REQUIRED"
+    },
+    {
+      "indicator_id": "CRA57-RIGHTEL-ping3g",
+      "legacy_identifier": "ping3g",
+      "canonical_measure": "download_throughput_3g",
+      "operator": "RIGHTEL",
+      "generation": "3G",
+      "source_page": 27,
+      "unit": "Mbps",
+      "semantic_correction": "The original page heading identifies data-transfer/download speed (سرعت انتقال داده), not ping/RTT. Preserve numeric values; do not interpret these fields as latency.",
+      "status": "CONFIRMED_SEMANTIC_LABEL_CORRECTION_REQUIRED"
+    },
+    {
+      "indicator_id": "CRA57-RIGHTEL-ping4g",
+      "legacy_identifier": "ping4g",
+      "canonical_measure": "download_throughput_4g",
+      "operator": "RIGHTEL",
+      "generation": "4G",
+      "source_page": 27,
+      "unit": "Mbps",
+      "semantic_correction": "The original page heading identifies data-transfer/download speed (سرعت انتقال داده), not ping/RTT. Preserve numeric values; do not interpret these fields as latency.",
+      "status": "CONFIRMED_SEMANTIC_LABEL_CORRECTION_REQUIRED"
+    }
+  ],
+  "controls": [
+    "Do not overwrite the original extracted inventory; preserve the transcription as received and record a traceable correction.",
+    "Do not release the 130-indicator set as fully verified; only seven pages / 72 indicators have been manually inspected in this audit cycle.",
+    "Page 14 RTT/Jitter values are a separate measure family from page 27 download-throughput values.",
+    "The 6 legacy ping3g/ping4g identifiers are semantically misleading; their values and Mbps unit are download throughput, not latency."
+  ]
+}
