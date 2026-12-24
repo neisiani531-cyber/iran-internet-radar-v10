@@ -38,7 +38,7 @@
       },
       "created_at": "2026-12-24T00:00:00+03:30",
       "record_status": "ACTIVE",
-      "notes": "SHA-256 value is copied from the legacy source manifest and has not been recomputed against original workbook bytes in this context. Cell formulas and original workbook layout remain unverified."
+      "notes": "The original XLSX has a Library catalog entry (file ID file_00000000445c81f4ac3438c7acf06e90), but raw-byte materialization is not authorized in this context. SHA256 is copied from the legacy source manifest and has not been recomputed against original workbook bytes. Cell formulas and original workbook layout remain unverified."
     }
   ],
   "indicators": [
@@ -55413,7 +55413,6 @@
     "sheet_id": "speed-0",
     "source_file": "Speed _ Fcp & Unsp _ 1405.06.xlsx",
     "source_sha256_from_legacy_manifest": "b144309955a3b8c895b635e6017d8fafd99a64534930f183249035e5aa223580",
-    "original_xlsx_available": false,
     "provider_rows": 22,
     "reported_aggregate_row": 26,
     "band_count": 7,
@@ -55430,6 +55429,54 @@
       "All source values are from normalized JSON; original XLSX formulas/cell bytes are unavailable.",
       "The reported aggregate row is explicitly separated from provider-level rows."
     ],
-    "total_row_overall_cells": 69
-  }
+    "total_row_overall_cells": 69,
+    "original_xlsx_library_reference_found": true,
+    "original_xlsx_raw_bytes_available": false,
+    "original_xlsx_library_file_id": "file_00000000445c81f4ac3438c7acf06e90",
+    "row_reconciliation": {
+      "provider_rows_total": 22,
+      "rows_with_all_7_speed_bands_reported": 16,
+      "rows_with_all_7_speed_bands_missing": 6,
+      "rows_with_partial_missing_cells": 20,
+      "rows_where_band_sum_equals_overall_total": 16,
+      "reported_overall_provider_sum": 1750431,
+      "reported_aggregate_overall": 1750431,
+      "overall_sum_difference": 0,
+      "interpretation": "The six rows with all speed-band cells null but overall total zero are treated as missing band data, not proof of zero subscriptions in each band. The 20 partial null cells in otherwise populated rows also remain missing."
+    }
+  },
+  "data_quality_findings": [
+    {
+      "finding_id": "ADSL-QUALITY-001",
+      "severity": "HIGH",
+      "title": "Missing speed-band data in six provider rows",
+      "provider_rows": [
+        "افرانت",
+        "رایتل",
+        "مبین نت",
+        "مخابرات",
+        "ایرانسل",
+        "فرابرد داده‌های ایرانیان(فناپ)"
+      ],
+      "details": "All seven speed-band triplets are null for these six providers, while their overall totals are reported as zero. The null cells are preserved as missing; they are not imputed as zero.",
+      "impact": "Provider-level speed-band distribution is incomplete. Cross-provider comparisons and band shares must disclose missing rows.",
+      "disposition": "OPEN_HOLD_FOR_SOURCE_REVIEW"
+    },
+    {
+      "finding_id": "ADSL-QUALITY-002",
+      "severity": "MEDIUM",
+      "title": "Twenty partial missing speed-band cells",
+      "details": "Twenty null cells remain within otherwise populated provider rows. They are retained as missing and excluded from sums unless the source workbook clarifies their meaning.",
+      "impact": "A band-level aggregate may not be treated as fully complete without cell-level missingness review.",
+      "disposition": "OPEN_HOLD_FOR_SOURCE_REVIEW"
+    },
+    {
+      "finding_id": "ADSL-RECONCILIATION-001",
+      "severity": "INFO",
+      "title": "Available provider totals reconcile to reported aggregate",
+      "details": "For the 16 providers with all seven speed-band totals reported, each sum of speed-band totals equals the provider overall total. Sum of all reported provider overall totals equals the reported aggregate 1,750,431. The legacy extract reports no reconciliation differences.",
+      "impact": "Arithmetic reconciliation is consistent for available values; it does not resolve missing band data or verify workbook formulas.",
+      "disposition": "RECONCILED_WITH_LIMITS"
+    }
+  ]
 }
