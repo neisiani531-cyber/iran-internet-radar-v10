@@ -1,0 +1,320 @@
+{
+  "schema_version": "2.0.0",
+  "migration_mode": "SHADOW_PILOT_NOT_PRODUCTION",
+  "sources": [
+    {
+      "source_id": "SRC-NCC-USER-TEXT-2026-10-27",
+      "source_type": "USER_SUPPLIED_FILE",
+      "title": "متن اولیه گزارش عملکرد سکوها، شش‌ماهه نخست ۱۴۰۵",
+      "publisher": "گزارش منتسب به مرکز ملی فضای مجازی؛ متن اولیه ارائه‌شده توسط کاربر",
+      "origin": {
+        "uri_or_identifier": "NCC_USER_TEXT_2026-10-27",
+        "access_class": "USER_PROVIDED",
+        "original_filename": "src/platform-report-complete.json",
+        "source_owner": "user-provided evidence intake"
+      },
+      "publication": {
+        "published_at": null,
+        "version": null,
+        "language": "fa"
+      },
+      "retrieval": {
+        "retrieved_at": "2026-12-24T00:00:00+03:30",
+        "retrieval_status": "USER_SUPPLIED",
+        "retrieval_method": "Prior project intake; source image/PDF not available in this audit context",
+        "http_status": 403,
+        "retrieved_by": "A08.6.3 migration pilot"
+      },
+      "integrity": {
+        "hash_algorithm": "NONE",
+        "hash_value": "",
+        "byte_size": null
+      },
+      "rights": {
+        "access_rights": "UNKNOWN",
+        "redistribution": "UNKNOWN",
+        "privacy_review": "PENDING"
+      },
+      "created_at": "2026-12-24T00:00:00+03:30",
+      "record_status": "ACTIVE",
+      "notes": "The JSON record is a structured transcription of user-provided primary text. The original source image/document could not be retrieved (HTTP 403). It is not independently verified primary-source evidence."
+    }
+  ],
+  "indicators": [
+    {
+      "indicator_id": "PLATFORM-RUBIKA-CONTENT-VOLUME",
+      "name": "تعداد محتوای تولیدشده روبیکا",
+      "concept": "حجم محتوای تولیدشده در سکوی روبیکا طی دوره گزارش‌شده",
+      "definition": "تعداد محتوای گزارش‌شده توسط منبع؛ تعریف عملیاتی محتوا و قواعد شمارش هنوز از سند اولیه کنترل نشده است.",
+      "domain": "platforms",
+      "value_kind": "COUNT",
+      "unit": "million contents",
+      "measurement": {
+        "numerator_definition": "مقدار گزارش‌شده برای تولید محتوا",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "محتوای مشمول تعریف ناشر؛ تعریف دقیق در سند اولیه تأیید نشده"
+      },
+      "periodicity": "IRREGULAR",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Do not compare or aggregate until the source's content definition and counting method are verified."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source definition and deduplication method are pending."
+      },
+      "source_requirements": [
+        "Original report or authenticated copy",
+        "Definition of content and counting method"
+      ],
+      "known_limitations": [
+        "Original source image unavailable",
+        "Definition and deduplication method not verified"
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "PLATFORM-RUBIKA-ACTIVE-CHANNELS",
+      "name": "تعداد کانال‌ها/صفحات فعال روبیکا",
+      "concept": "تعداد کانال‌ها یا صفحات فعال گزارش‌شده در روبیکا",
+      "definition": "عدد گزارش‌شده با عنوان کانال/صفحه فعال؛ دامنه و تعریف فعال‌بودن هنوز از سند اولیه کنترل نشده است.",
+      "domain": "platforms",
+      "value_kind": "COUNT",
+      "unit": "thousand channels/pages",
+      "measurement": {
+        "numerator_definition": "مقدار گزارش‌شده برای کانال/صفحه فعال",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "کانال‌ها/صفحات مشمول تعریف ناشر؛ تعریف دقیق فعال‌بودن تأیید نشده"
+      },
+      "periodicity": "IRREGULAR",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Do not compare across platforms until channels and pages are harmonized."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "The source label combines channels/pages and needs clarification."
+      },
+      "source_requirements": [
+        "Original report or authenticated copy",
+        "Operational definition of active channel/page"
+      ],
+      "known_limitations": [
+        "Original source image unavailable",
+        "Channels and pages may not be equivalent units"
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS-NCC1405H1-001",
+      "indicator_id": "PLATFORM-RUBIKA-CONTENT-VOLUME",
+      "source_id": "SRC-NCC-USER-TEXT-2026-10-27",
+      "value": 227.7,
+      "raw_value": 227.7,
+      "unit": "million contents",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_TOTAL",
+        "period_label": "شش‌ماهه نخست ۱۴۰۵",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "PLATFORM",
+        "code": "RUBIKA",
+        "name": "روبیکا"
+      },
+      "population": {
+        "population_definition": "محتوای تولیدشده طبق تعریف گزارش‌دهنده؛ تعریف دقیق در دسترس نیست",
+        "numerator": 227.7,
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "گزارش سکو؛ دامنه پوشش مستقل تأیید نشده"
+      },
+      "extraction": {
+        "method": "MANUAL_TRANSCRIPTION",
+        "source_locator": "src/platform-report-complete.json#/records/NCC1405H1-001",
+        "source_page": null,
+        "source_sheet": null,
+        "source_cell_or_range": null,
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.3-pilot-0.1"
+      },
+      "quality_state": "SOURCE_REPORTED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Attributed to user-provided primary text; original image/document unavailable",
+        "Not independently verified; do not present as confirmed official statistic"
+      ]
+    },
+    {
+      "observation_id": "OBS-NCC1405H1-002",
+      "indicator_id": "PLATFORM-RUBIKA-ACTIVE-CHANNELS",
+      "source_id": "SRC-NCC-USER-TEXT-2026-10-27",
+      "value": 512.9,
+      "raw_value": 512.9,
+      "unit": "thousand channels",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شش‌ماهه نخست ۱۴۰۵",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "PLATFORM",
+        "code": "RUBIKA",
+        "name": "روبیکا"
+      },
+      "population": {
+        "population_definition": "کانال/صفحات فعال طبق تعریف گزارش‌دهنده؛ تعریف دقیق در دسترس نیست",
+        "numerator": 512.9,
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "گزارش سکو؛ دامنه پوشش مستقل تأیید نشده"
+      },
+      "extraction": {
+        "method": "MANUAL_TRANSCRIPTION",
+        "source_locator": "src/platform-report-complete.json#/records/NCC1405H1-002",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.3-pilot-0.1"
+      },
+      "quality_state": "SOURCE_REPORTED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original image/document unavailable",
+        "Label combines channels/pages; exact unit and active definition require verification"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-NCC-RUBIKA-H1-1405-001",
+      "statement": "در متن اولیه ارائه‌شده برای گزارش شش‌ماهه نخست ۱۴۰۵، حجم تولید محتوای روبیکا ۲۲۷٫۷ میلیون محتوا گزارش شده است؛ این عدد هنوز با تصویر یا نسخه اصیل گزارش تطبیق نشده است.",
+      "claim_type": "DESCRIPTIVE",
+      "scope": {
+        "geography": "روبیکا",
+        "period_label": "شش‌ماهه نخست ۱۴۰۵",
+        "population": "محتوای گزارش‌شده توسط سکو"
+      },
+      "evidence_links": [
+        {
+          "observation_id": "OBS-NCC1405H1-001",
+          "relationship": "SUPPORTS",
+          "note": "پشتیبانی صرفاً در سطح متن اولیه منتسب به گزارش؛ نه تأیید مستقل منبع اصلی."
+        }
+      ],
+      "reasoning": "Claim is deliberately phrased as a reported value, not as an independently verified fact.",
+      "status": "SUPPORTED_WITH_LIMITS",
+      "created_at": "2026-12-24T00:00:00+03:30",
+      "public_wording": "در متن اولیه گزارش، ۲۲۷٫۷ میلیون محتوا برای روبیکا اعلام شده است؛ سند تصویری اولیه هنوز بررسی نشده است.",
+      "limitations": [
+        "Original report unavailable for visual verification",
+        "Counting definition and deduplication method unknown"
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "assessment_id": "ASM-NCC1405H1-001",
+      "target_type": "OBSERVATION",
+      "target_id": "OBS-NCC1405H1-001",
+      "review_status": "REVIEWED",
+      "checks": [
+        {
+          "check_id": "IDENTITY",
+          "result": "PARTIAL",
+          "evidence_note": "Structured record identifies platform and reporting period; original issuer document unavailable."
+        },
+        {
+          "check_id": "ORIGINALITY",
+          "result": "NOT_CHECKED",
+          "evidence_note": "Original report image/PDF unavailable."
+        },
+        {
+          "check_id": "INTEGRITY",
+          "result": "PARTIAL",
+          "evidence_note": "JSON snapshot exists; original file bytes/hash not available."
+        },
+        {
+          "check_id": "TRANSCRIPTION",
+          "result": "PARTIAL",
+          "evidence_note": "Matches previously supplied primary text; no page-image comparison."
+        },
+        {
+          "check_id": "DEFINITION",
+          "result": "NOT_CHECKED"
+        },
+        {
+          "check_id": "TIME_SCOPE",
+          "result": "PARTIAL",
+          "evidence_note": "Persian source-native period label retained; exact start/end dates not inferred."
+        },
+        {
+          "check_id": "DENOMINATOR",
+          "result": "NOT_APPLICABLE"
+        },
+        {
+          "check_id": "METHOD",
+          "result": "NOT_CHECKED"
+        },
+        {
+          "check_id": "REPRODUCIBILITY",
+          "result": "PARTIAL"
+        },
+        {
+          "check_id": "INDEPENDENCE",
+          "result": "NOT_CHECKED"
+        },
+        {
+          "check_id": "CONFLICTS",
+          "result": "NOT_CHECKED"
+        },
+        {
+          "check_id": "RIGHTS_PRIVACY",
+          "result": "NOT_CHECKED"
+        },
+        {
+          "check_id": "UNCERTAINTY",
+          "result": "PARTIAL",
+          "evidence_note": "Uncertainty is provenance/methodological, not a numeric confidence interval."
+        }
+      ],
+      "decision": "ADMIT_RESEARCH",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "conditions": [
+        "Always attribute to user-provided primary text",
+        "Do not use as an independently verified official KPI",
+        "Reassess after original report image/PDF is obtained"
+      ],
+      "next_review_due": "2027-03-24",
+      "reviewed_at": "2026-12-24T00:00:00+03:30",
+      "reviewer": "A08.6.3 migration pilot",
+      "decision_rationale": "Admitted only as attributed research context. Not approved for public dashboard or decision support."
+    }
+  ]
+}
