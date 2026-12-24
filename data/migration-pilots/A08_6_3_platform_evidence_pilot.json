@@ -149,9 +149,6 @@
       "extraction": {
         "method": "MANUAL_TRANSCRIPTION",
         "source_locator": "src/platform-report-complete.json#/records/NCC1405H1-001",
-        "source_page": null,
-        "source_sheet": null,
-        "source_cell_or_range": null,
         "extracted_at": "2026-12-24T00:00:00+03:30",
         "extractor_version": "A08.6.3-pilot-0.1"
       },
