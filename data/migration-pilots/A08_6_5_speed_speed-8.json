@@ -1,0 +1,4674 @@
+{
+  "schema_version": "2.0.0",
+  "migration_mode": "SHADOW_PILOT_NOT_PRODUCTION",
+  "migration_id": "A08.6.5-SPEED-8",
+  "sources": [
+    {
+      "source_id": "SRC-SPEED-1405-06",
+      "source_type": "USER_SUPPLIED_FILE",
+      "title": "سرعت 06-1405.xlsx",
+      "publisher": "گزارش تجمیعی شرکت‌های ارتباطی / فایل ارسالی کاربر",
+      "origin": {
+        "uri_or_identifier": "سرعت 06-1405.xlsx",
+        "access_class": "USER_PROVIDED",
+        "repository_path": "src/command-access-normalized.json",
+        "original_filename": "سرعت 06-1405.xlsx",
+        "source_owner": "گزارش‌دهی اپراتورها"
+      },
+      "publication": {
+        "published_at": null,
+        "version": null,
+        "language": "fa"
+      },
+      "retrieval": {
+        "retrieved_at": "2026-12-24T00:00:00+03:30",
+        "retrieval_status": "PARTIAL",
+        "retrieval_method": "Imported from normalized JSON; original workbook bytes and formulas unavailable",
+        "retrieved_by": "A08.6.5"
+      },
+      "integrity": {
+        "hash_algorithm": "SHA256",
+        "hash_value": "9f217a9e5fed086a07317dd55ca58c199f160e4cde4e9389927a7a122aa014f3",
+        "byte_size": null
+      },
+      "rights": {
+        "access_rights": "UNKNOWN",
+        "redistribution": "UNKNOWN",
+        "privacy_review": "PENDING"
+      },
+      "created_at": "2026-12-24T00:00:00+03:30",
+      "record_status": "ACTIVE",
+      "notes": "SHA256 copied from legacy manifest, not recomputed; original workbook and formulas unverified."
+    }
+  ],
+  "indicators": [
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B01-PERSON",
+      "name": "VDSL؛ تا 256Kbps؛ حقیقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند تا 256Kbps، گروه حقیقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/تا 256Kbps/حقیقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B01-LEGAL",
+      "name": "VDSL؛ تا 256Kbps؛ حقوقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند تا 256Kbps، گروه حقوقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/تا 256Kbps/حقوقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B01-TOTAL",
+      "name": "VDSL؛ تا 256Kbps؛ کل",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند تا 256Kbps، گروه کل؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/تا 256Kbps/کل",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B02-PERSON",
+      "name": "VDSL؛ 256Kbps تا2Mbps؛ حقیقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 256Kbps تا2Mbps، گروه حقیقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/256Kbps تا2Mbps/حقیقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B02-LEGAL",
+      "name": "VDSL؛ 256Kbps تا2Mbps؛ حقوقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 256Kbps تا2Mbps، گروه حقوقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/256Kbps تا2Mbps/حقوقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B02-TOTAL",
+      "name": "VDSL؛ 256Kbps تا2Mbps؛ کل",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 256Kbps تا2Mbps، گروه کل؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/256Kbps تا2Mbps/کل",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B03-PERSON",
+      "name": "VDSL؛ 2Mbps تا 10Mbps؛ حقیقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 2Mbps تا 10Mbps، گروه حقیقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/2Mbps تا 10Mbps/حقیقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B03-LEGAL",
+      "name": "VDSL؛ 2Mbps تا 10Mbps؛ حقوقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 2Mbps تا 10Mbps، گروه حقوقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/2Mbps تا 10Mbps/حقوقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B03-TOTAL",
+      "name": "VDSL؛ 2Mbps تا 10Mbps؛ کل",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 2Mbps تا 10Mbps، گروه کل؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/2Mbps تا 10Mbps/کل",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B04-PERSON",
+      "name": "VDSL؛ 10Mbps تا 20Mbps؛ حقیقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 10Mbps تا 20Mbps، گروه حقیقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/10Mbps تا 20Mbps/حقیقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B04-LEGAL",
+      "name": "VDSL؛ 10Mbps تا 20Mbps؛ حقوقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 10Mbps تا 20Mbps، گروه حقوقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/10Mbps تا 20Mbps/حقوقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B04-TOTAL",
+      "name": "VDSL؛ 10Mbps تا 20Mbps؛ کل",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 10Mbps تا 20Mbps، گروه کل؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/10Mbps تا 20Mbps/کل",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B05-PERSON",
+      "name": "VDSL؛ 20Mbps تا 30Mbps؛ حقیقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 20Mbps تا 30Mbps، گروه حقیقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/20Mbps تا 30Mbps/حقیقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B05-LEGAL",
+      "name": "VDSL؛ 20Mbps تا 30Mbps؛ حقوقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 20Mbps تا 30Mbps، گروه حقوقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/20Mbps تا 30Mbps/حقوقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B05-TOTAL",
+      "name": "VDSL؛ 20Mbps تا 30Mbps؛ کل",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 20Mbps تا 30Mbps، گروه کل؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/20Mbps تا 30Mbps/کل",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B06-PERSON",
+      "name": "VDSL؛ 30Mbps تا 100Mbps؛ حقیقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 30Mbps تا 100Mbps، گروه حقیقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/30Mbps تا 100Mbps/حقیقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B06-LEGAL",
+      "name": "VDSL؛ 30Mbps تا 100Mbps؛ حقوقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 30Mbps تا 100Mbps، گروه حقوقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/30Mbps تا 100Mbps/حقوقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B06-TOTAL",
+      "name": "VDSL؛ 30Mbps تا 100Mbps؛ کل",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 30Mbps تا 100Mbps، گروه کل؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/30Mbps تا 100Mbps/کل",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B07-PERSON",
+      "name": "VDSL؛ 100Mbps تا به بالاتر؛ حقیقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 100Mbps تا به بالاتر، گروه حقیقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/100Mbps تا به بالاتر/حقیقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B07-LEGAL",
+      "name": "VDSL؛ 100Mbps تا به بالاتر؛ حقوقی",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 100Mbps تا به بالاتر، گروه حقوقی؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/100Mbps تا به بالاتر/حقوقی",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-B07-TOTAL",
+      "name": "VDSL؛ 100Mbps تا به بالاتر؛ کل",
+      "concept": "تعداد اشتراک در باند سرعت اسمی سرویس به تفکیک نوع مشترک",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار گزارش‌شده VDSL، باند 100Mbps تا به بالاتر، گروه کل؛ باند سرعت سرویس است نه سرعت اندازه‌گیری‌شده.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/100Mbps تا به بالاتر/کل",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "شرکت‌های مندرج در همین فایل؛ پوشش کل بازار احراز نشده."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Reported total row separate from provider detail."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Source-native labels retained."
+      },
+      "source_requirements": [
+        "Original XLSX workbook and speed-band definitions"
+      ],
+      "known_limitations": [
+        "Original workbook formulas not inspected.",
+        "Null values remain missing."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-PERSON",
+      "name": "VDSL؛ مجموع همه باندها؛ حقیقی",
+      "concept": "مجموع اشتراک گزارش‌شده در سرویس",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار کل گزارش‌شده VDSL برای گروه حقیقی.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/حقیقی/overall",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "گزارش‌دهندگان مندرج در فایل."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Do not add total row to provider rows."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Reported total preserved separately."
+      },
+      "source_requirements": [
+        "Original workbook"
+      ],
+      "known_limitations": [
+        "Original formulas unverified."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-LEGAL",
+      "name": "VDSL؛ مجموع همه باندها؛ حقوقی",
+      "concept": "مجموع اشتراک گزارش‌شده در سرویس",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار کل گزارش‌شده VDSL برای گروه حقوقی.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/حقوقی/overall",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "گزارش‌دهندگان مندرج در فایل."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Do not add total row to provider rows."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Reported total preserved separately."
+      },
+      "source_requirements": [
+        "Original workbook"
+      ],
+      "known_limitations": [
+        "Original formulas unverified."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    },
+    {
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-TOTAL",
+      "name": "VDSL؛ مجموع همه باندها؛ کل",
+      "concept": "مجموع اشتراک گزارش‌شده در سرویس",
+      "domain": "fixed_access_speed_distribution",
+      "definition": "مقدار کل گزارش‌شده VDSL برای گروه کل.",
+      "value_kind": "COUNT",
+      "unit": "اشتراک",
+      "measurement": {
+        "numerator_definition": "VDSL/کل/overall",
+        "denominator_rule": "NOT_APPLICABLE_FOR_REPORTED_COUNT",
+        "population_rule": "گزارش‌دهندگان مندرج در فایل."
+      },
+      "periodicity": "MONTHLY",
+      "aggregation": {
+        "method": "NONE",
+        "rollup_allowed": false,
+        "rollup_constraints": "Do not add total row to provider rows."
+      },
+      "directionality": "CONTEXT_ONLY",
+      "comparability": {
+        "cross_period": "UNKNOWN",
+        "cross_geography": "NOT_COMPARABLE",
+        "cross_source": "UNKNOWN",
+        "notes": "Reported total preserved separately."
+      },
+      "source_requirements": [
+        "Original workbook"
+      ],
+      "known_limitations": [
+        "Original formulas unverified."
+      ],
+      "status": "DRAFT",
+      "version": "0.1"
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "OBS-SPEED-8-R5-CC",
+      "indicator_id": "IND-SPEED-SPEED-8-B01-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/0",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "C5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CD",
+      "indicator_id": "IND-SPEED-SPEED-8-B01-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/1",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "D5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CE",
+      "indicator_id": "IND-SPEED-SPEED-8-B01-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/2",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "E5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CF",
+      "indicator_id": "IND-SPEED-SPEED-8-B02-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/3",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "F5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CG",
+      "indicator_id": "IND-SPEED-SPEED-8-B02-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/4",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "G5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CH",
+      "indicator_id": "IND-SPEED-SPEED-8-B02-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/5",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "H5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CI",
+      "indicator_id": "IND-SPEED-SPEED-8-B03-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 78,
+      "raw_value": 78,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/6",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "I5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CJ",
+      "indicator_id": "IND-SPEED-SPEED-8-B03-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/7",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "J5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CK",
+      "indicator_id": "IND-SPEED-SPEED-8-B03-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 78,
+      "raw_value": 78,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/8",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "K5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CL",
+      "indicator_id": "IND-SPEED-SPEED-8-B04-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 56,
+      "raw_value": 56,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/9",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "L5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CM",
+      "indicator_id": "IND-SPEED-SPEED-8-B04-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/10",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "M5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CN",
+      "indicator_id": "IND-SPEED-SPEED-8-B04-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 56,
+      "raw_value": 56,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/11",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "N5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CO",
+      "indicator_id": "IND-SPEED-SPEED-8-B05-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/12",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "O5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CP",
+      "indicator_id": "IND-SPEED-SPEED-8-B05-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/13",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "P5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CQ",
+      "indicator_id": "IND-SPEED-SPEED-8-B05-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/14",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "Q5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CR",
+      "indicator_id": "IND-SPEED-SPEED-8-B06-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/15",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "R5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CS",
+      "indicator_id": "IND-SPEED-SPEED-8-B06-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/16",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "S5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CT",
+      "indicator_id": "IND-SPEED-SPEED-8-B06-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/17",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "T5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CU",
+      "indicator_id": "IND-SPEED-SPEED-8-B07-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/18",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "U5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CV",
+      "indicator_id": "IND-SPEED-SPEED-8-B07-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/19",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "V5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CW",
+      "indicator_id": "IND-SPEED-SPEED-8-B07-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/20",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "W5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CX",
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 134,
+      "raw_value": 134,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/21",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "X5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CY",
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/22",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "Y5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R5-CZ",
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 134,
+      "raw_value": 134,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "اطلاع رسان خلیج فارس"
+      },
+      "population": {
+        "population_definition": "VDSL؛ اطلاع رسان خلیج فارس؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/0/values/23",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "Z5",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CC",
+      "indicator_id": "IND-SPEED-SPEED-8-B01-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/0",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "C6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CD",
+      "indicator_id": "IND-SPEED-SPEED-8-B01-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/1",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "D6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CE",
+      "indicator_id": "IND-SPEED-SPEED-8-B01-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/2",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "E6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CF",
+      "indicator_id": "IND-SPEED-SPEED-8-B02-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/3",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "F6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CG",
+      "indicator_id": "IND-SPEED-SPEED-8-B02-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/4",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "G6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CH",
+      "indicator_id": "IND-SPEED-SPEED-8-B02-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/5",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "H6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CI",
+      "indicator_id": "IND-SPEED-SPEED-8-B03-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/6",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "I6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CJ",
+      "indicator_id": "IND-SPEED-SPEED-8-B03-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/7",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "J6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CK",
+      "indicator_id": "IND-SPEED-SPEED-8-B03-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/8",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "K6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CL",
+      "indicator_id": "IND-SPEED-SPEED-8-B04-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/9",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "L6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CM",
+      "indicator_id": "IND-SPEED-SPEED-8-B04-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/10",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "M6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CN",
+      "indicator_id": "IND-SPEED-SPEED-8-B04-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/11",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "N6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CO",
+      "indicator_id": "IND-SPEED-SPEED-8-B05-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/12",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "O6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CP",
+      "indicator_id": "IND-SPEED-SPEED-8-B05-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/13",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "P6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CQ",
+      "indicator_id": "IND-SPEED-SPEED-8-B05-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/14",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "Q6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CR",
+      "indicator_id": "IND-SPEED-SPEED-8-B06-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 7,
+      "raw_value": 7,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/15",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "R6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CS",
+      "indicator_id": "IND-SPEED-SPEED-8-B06-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/16",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "S6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CT",
+      "indicator_id": "IND-SPEED-SPEED-8-B06-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 7,
+      "raw_value": 7,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/17",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "T6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CU",
+      "indicator_id": "IND-SPEED-SPEED-8-B07-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/18",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "U6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CV",
+      "indicator_id": "IND-SPEED-SPEED-8-B07-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/19",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "V6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CW",
+      "indicator_id": "IND-SPEED-SPEED-8-B07-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/20",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "W6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CX",
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 7,
+      "raw_value": 7,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/21",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "X6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CY",
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/22",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "Y6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-R6-CZ",
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 7,
+      "raw_value": 7,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "OPERATOR",
+        "code": "OP-UNKNOWN",
+        "name": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب"
+      },
+      "population": {
+        "population_definition": "VDSL؛ پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/rows/1/values/23",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "Z6",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CC",
+      "indicator_id": "IND-SPEED-SPEED-8-B01-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/0",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "C7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CD",
+      "indicator_id": "IND-SPEED-SPEED-8-B01-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/1",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "D7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CE",
+      "indicator_id": "IND-SPEED-SPEED-8-B01-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/2",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "E7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CF",
+      "indicator_id": "IND-SPEED-SPEED-8-B02-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/3",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "F7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CG",
+      "indicator_id": "IND-SPEED-SPEED-8-B02-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/4",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "G7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CH",
+      "indicator_id": "IND-SPEED-SPEED-8-B02-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/5",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "H7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CI",
+      "indicator_id": "IND-SPEED-SPEED-8-B03-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 78,
+      "raw_value": 78,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/6",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "I7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CJ",
+      "indicator_id": "IND-SPEED-SPEED-8-B03-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/7",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "J7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CK",
+      "indicator_id": "IND-SPEED-SPEED-8-B03-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 78,
+      "raw_value": 78,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/8",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "K7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CL",
+      "indicator_id": "IND-SPEED-SPEED-8-B04-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 56,
+      "raw_value": 56,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/9",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "L7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CM",
+      "indicator_id": "IND-SPEED-SPEED-8-B04-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/10",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "M7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CN",
+      "indicator_id": "IND-SPEED-SPEED-8-B04-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 56,
+      "raw_value": 56,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/11",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "N7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CO",
+      "indicator_id": "IND-SPEED-SPEED-8-B05-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/12",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "O7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CP",
+      "indicator_id": "IND-SPEED-SPEED-8-B05-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/13",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "P7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CQ",
+      "indicator_id": "IND-SPEED-SPEED-8-B05-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/14",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "Q7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CR",
+      "indicator_id": "IND-SPEED-SPEED-8-B06-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 7,
+      "raw_value": 7,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/15",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "R7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CS",
+      "indicator_id": "IND-SPEED-SPEED-8-B06-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/16",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "S7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CT",
+      "indicator_id": "IND-SPEED-SPEED-8-B06-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 7,
+      "raw_value": 7,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/17",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "T7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CU",
+      "indicator_id": "IND-SPEED-SPEED-8-B07-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/18",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "U7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CV",
+      "indicator_id": "IND-SPEED-SPEED-8-B07-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/19",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "V7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CW",
+      "indicator_id": "IND-SPEED-SPEED-8-B07-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/20",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "W7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CX",
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-PERSON",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 141,
+      "raw_value": 141,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/21",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "X7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CY",
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-LEGAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 0,
+      "raw_value": 0,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/22",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "Y7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    },
+    {
+      "observation_id": "OBS-SPEED-8-TOTAL-CZ",
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-TOTAL",
+      "source_id": "SRC-SPEED-1405-06",
+      "value": 141,
+      "raw_value": 141,
+      "unit": "اشتراک",
+      "value_kind": "COUNT",
+      "time": {
+        "period_start": null,
+        "period_end": null,
+        "time_basis": "PERIOD_END_STOCK",
+        "period_label": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+        "timezone": "Asia/Tehran"
+      },
+      "geography": {
+        "level": "COUNTRY",
+        "code": "IR",
+        "name": "جمع گزارش‌شده"
+      },
+      "population": {
+        "population_definition": "VDSL؛ جمع گزارش‌شده؛ باند و گروه مشترک مطابق شاخص",
+        "denominator": null,
+        "denominator_status": "NOT_APPLICABLE",
+        "sample_size": null,
+        "sampling_method": "NOT_APPLICABLE",
+        "coverage": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+      },
+      "extraction": {
+        "method": "OTHER",
+        "source_locator": "src/command-access-normalized.json#/speed/speed-8/total/values/23",
+        "source_sheet": "VDSL",
+        "source_cell_or_range": "Z7",
+        "extracted_at": "2026-12-24T00:00:00+03:30",
+        "extractor_version": "A08.6.5"
+      },
+      "quality_state": "TRANSCRIBED_UNVERIFIED",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "limitations": [
+        "Original workbook and formulas not inspected.",
+        "Speed bands represent service tiers.",
+        "Reported total separate from detail rows."
+      ]
+    }
+  ],
+  "claims": [],
+  "assessments": [
+    {
+      "assessment_id": "ASM-SPEED-8-SOURCE",
+      "target_type": "SOURCE",
+      "target_id": "SRC-SPEED-1405-06",
+      "review_status": "IN_REVIEW",
+      "checks": [
+        {
+          "check_id": "IDENTITY",
+          "result": "PARTIAL"
+        },
+        {
+          "check_id": "ORIGINALITY",
+          "result": "NOT_CHECKED"
+        },
+        {
+          "check_id": "INTEGRITY",
+          "result": "PARTIAL"
+        },
+        {
+          "check_id": "TRANSCRIPTION",
+          "result": "PARTIAL"
+        },
+        {
+          "check_id": "DEFINITION",
+          "result": "PARTIAL"
+        },
+        {
+          "check_id": "TIME_SCOPE",
+          "result": "PARTIAL"
+        },
+        {
+          "check_id": "GEOGRAPHY",
+          "result": "PARTIAL"
+        },
+        {
+          "check_id": "DENOMINATOR",
+          "result": "NOT_APPLICABLE"
+        },
+        {
+          "check_id": "METHOD",
+          "result": "NOT_CHECKED"
+        },
+        {
+          "check_id": "REPRODUCIBILITY",
+          "result": "NOT_CHECKED"
+        },
+        {
+          "check_id": "INDEPENDENCE",
+          "result": "NOT_CHECKED"
+        },
+        {
+          "check_id": "CONFLICTS",
+          "result": "PARTIAL"
+        },
+        {
+          "check_id": "RIGHTS_PRIVACY",
+          "result": "NOT_CHECKED"
+        },
+        {
+          "check_id": "UNCERTAINTY",
+          "result": "PARTIAL"
+        }
+      ],
+      "decision": "ADMIT_RESEARCH",
+      "allowed_use": [
+        "RESEARCH_CONTEXT"
+      ],
+      "conditions": [
+        "No public KPI or decision use before original workbook QA.",
+        "Keep nulls missing; do not impute zero.",
+        "Do not double-count reported total row."
+      ],
+      "next_review_due": "2027-03-24",
+      "reviewed_at": "2026-12-24T00:00:00+03:30",
+      "reviewer": "A08.6.5",
+      "decision_rationale": "Research-only migration; original workbook unverified."
+    }
+  ],
+  "legacy_sheet_snapshot": {
+    "id": "speed-8",
+    "file": "سرعت 06-1405.xlsx",
+    "sheet": "VDSL",
+    "header_row": 3,
+    "period": "شهریور ۱۴۰۵؛ بر اساس نام فایل، مگر ذکر صریح در عنوان",
+    "bands": [
+      {
+        "label": "تا 256Kbps",
+        "source_column": 3,
+        "total_index": 2,
+        "person_index": 0,
+        "legal_index": 1
+      },
+      {
+        "label": "256Kbps تا2Mbps",
+        "source_column": 6,
+        "total_index": 5,
+        "person_index": 3,
+        "legal_index": 4
+      },
+      {
+        "label": "2Mbps تا 10Mbps",
+        "source_column": 9,
+        "total_index": 8,
+        "person_index": 6,
+        "legal_index": 7
+      },
+      {
+        "label": "10Mbps تا 20Mbps",
+        "source_column": 12,
+        "total_index": 11,
+        "person_index": 9,
+        "legal_index": 10
+      },
+      {
+        "label": "20Mbps تا 30Mbps",
+        "source_column": 15,
+        "total_index": 14,
+        "person_index": 12,
+        "legal_index": 13
+      },
+      {
+        "label": "30Mbps تا 100Mbps",
+        "source_column": 18,
+        "total_index": 17,
+        "person_index": 15,
+        "legal_index": 16
+      },
+      {
+        "label": "100Mbps تا به بالاتر",
+        "source_column": 21,
+        "total_index": 20,
+        "person_index": 18,
+        "legal_index": 19
+      }
+    ],
+    "rows": [
+      {
+        "company": "اطلاع رسان خلیج فارس",
+        "row": 5,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          78,
+          0,
+          78,
+          56,
+          0,
+          56,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          134,
+          0,
+          134
+        ]
+      },
+      {
+        "company": "پیشگامان توسعه فناوری اطلاعات و ارتباطات جنوب",
+        "row": 6,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          7,
+          0,
+          0,
+          0,
+          7,
+          0,
+          7
+        ]
+      }
+    ],
+    "total": {
+      "company": "جمع گزارش‌شده",
+      "row": 7,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        78,
+        0,
+        78,
+        56,
+        0,
+        56,
+        0,
+        0,
+        0,
+        7,
+        0,
+        7,
+        0,
+        0,
+        0,
+        141,
+        0,
+        141
+      ]
+    },
+    "issues": [],
+    "reconciliation_differences": [],
+    "scope": "شرکت‌های همین فایل؛ باند سرعت سرویس، نه سرعت اندازه‌گیری‌شده"
+  },
+  "missingness_register": [
+    {
+      "index": 0,
+      "source_column": 3,
+      "letter": "C",
+      "indicator_id": "IND-SPEED-SPEED-8-B01-PERSON",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 1,
+      "source_column": 4,
+      "letter": "D",
+      "indicator_id": "IND-SPEED-SPEED-8-B01-LEGAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 2,
+      "source_column": 5,
+      "letter": "E",
+      "indicator_id": "IND-SPEED-SPEED-8-B01-TOTAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 3,
+      "source_column": 6,
+      "letter": "F",
+      "indicator_id": "IND-SPEED-SPEED-8-B02-PERSON",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 4,
+      "source_column": 7,
+      "letter": "G",
+      "indicator_id": "IND-SPEED-SPEED-8-B02-LEGAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 5,
+      "source_column": 8,
+      "letter": "H",
+      "indicator_id": "IND-SPEED-SPEED-8-B02-TOTAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 6,
+      "source_column": 9,
+      "letter": "I",
+      "indicator_id": "IND-SPEED-SPEED-8-B03-PERSON",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 1,
+      "fractional": 0
+    },
+    {
+      "index": 7,
+      "source_column": 10,
+      "letter": "J",
+      "indicator_id": "IND-SPEED-SPEED-8-B03-LEGAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 8,
+      "source_column": 11,
+      "letter": "K",
+      "indicator_id": "IND-SPEED-SPEED-8-B03-TOTAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 1,
+      "fractional": 0
+    },
+    {
+      "index": 9,
+      "source_column": 12,
+      "letter": "L",
+      "indicator_id": "IND-SPEED-SPEED-8-B04-PERSON",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 1,
+      "fractional": 0
+    },
+    {
+      "index": 10,
+      "source_column": 13,
+      "letter": "M",
+      "indicator_id": "IND-SPEED-SPEED-8-B04-LEGAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 11,
+      "source_column": 14,
+      "letter": "N",
+      "indicator_id": "IND-SPEED-SPEED-8-B04-TOTAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 1,
+      "fractional": 0
+    },
+    {
+      "index": 12,
+      "source_column": 15,
+      "letter": "O",
+      "indicator_id": "IND-SPEED-SPEED-8-B05-PERSON",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 13,
+      "source_column": 16,
+      "letter": "P",
+      "indicator_id": "IND-SPEED-SPEED-8-B05-LEGAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 14,
+      "source_column": 17,
+      "letter": "Q",
+      "indicator_id": "IND-SPEED-SPEED-8-B05-TOTAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 15,
+      "source_column": 18,
+      "letter": "R",
+      "indicator_id": "IND-SPEED-SPEED-8-B06-PERSON",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 1,
+      "fractional": 0
+    },
+    {
+      "index": 16,
+      "source_column": 19,
+      "letter": "S",
+      "indicator_id": "IND-SPEED-SPEED-8-B06-LEGAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 17,
+      "source_column": 20,
+      "letter": "T",
+      "indicator_id": "IND-SPEED-SPEED-8-B06-TOTAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 1,
+      "fractional": 0
+    },
+    {
+      "index": 18,
+      "source_column": 21,
+      "letter": "U",
+      "indicator_id": "IND-SPEED-SPEED-8-B07-PERSON",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 19,
+      "source_column": 22,
+      "letter": "V",
+      "indicator_id": "IND-SPEED-SPEED-8-B07-LEGAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 20,
+      "source_column": 23,
+      "letter": "W",
+      "indicator_id": "IND-SPEED-SPEED-8-B07-TOTAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 21,
+      "source_column": 24,
+      "letter": "X",
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-PERSON",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 0,
+      "fractional": 0
+    },
+    {
+      "index": 22,
+      "source_column": 25,
+      "letter": "Y",
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-LEGAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 3,
+      "fractional": 0
+    },
+    {
+      "index": 23,
+      "source_column": 26,
+      "letter": "Z",
+      "indicator_id": "IND-SPEED-SPEED-8-OVERALL-TOTAL",
+      "non_null": 3,
+      "missing": 0,
+      "zero": 0,
+      "fractional": 0
+    }
+  ],
+  "data_quality_findings": [
+    {
+      "finding_id": "speed-8-MISSING",
+      "severity": "MEDIUM",
+      "title": "Missing speed-band cells",
+      "details": "0 missing cells retained as missing.",
+      "disposition": "OPEN_SOURCE_REVIEW"
+    }
+  ],
+  "migration_metadata": {
+    "legacy_repository_ref": "feat/seven-domain-command-20261027",
+    "legacy_path": "src/command-access-normalized.json",
+    "legacy_blob_sha": "71fc56a77e3fbbe8c370750b7a238f4898fb3335",
+    "source_file": "سرعت 06-1405.xlsx",
+    "source_sha256_from_legacy_manifest": "9f217a9e5fed086a07317dd55ca58c199f160e4cde4e9389927a7a122aa014f3",
+    "sheet_id": "speed-8",
+    "sheet": "VDSL",
+    "original_workbook_bytes_available": false,
+    "provider_rows": 2,
+    "reported_total_rows": 1,
+    "indicator_count": 24,
+    "observation_count": 72,
+    "quarantined_observations": 0,
+    "missing_cells": 0,
+    "created_at": "2026-12-24T00:00:00+03:30"
+  }
+}
