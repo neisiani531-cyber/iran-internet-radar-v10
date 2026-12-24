@@ -1,0 +1,4 @@
+claim_id,dossier_id,claim_text,evidence_ids,claim_type,confidence,status,visualization_id,notes
+P01-F001,P01,نارضایتی گزارش‌شده از عملکرد دولت در اینترنت بالا است,EV-P01-001,reported_statistic,LOW,SOURCE_PDF_FOUND_FINAL_REVIEW_PENDING,,اصل گزارش ملت ۲۱۹۲۱ بازیابی شده؛ عدد ۷۱٫۷ جمع ۴۱٫۵ و ۳۰٫۲ است؛ روش وزن‌دهی و تحلیل هنوز گیت نشده
+P01-F002,P01,قیمت و سرعت از محورهای نارضایتی گزارش شده‌اند,EV-P01-002;EV-P01-003,reported_statistic,LOW,SOURCE_PDF_FOUND_FINAL_REVIEW_PENDING,,اصل گزارش موجود است؛ ۵۸٫۸ ارزیابی سرعت کاربران و ۷۳٫۵ جمع دو گروه رضایت از قیمت بسته موبایل است؛ تعمیم علّی مجاز نیست
+P01-F003,P01,بخشی از پاسخ‌دهندگان استفاده از VPN را گزارش کرده‌اند,EV-P01-004,reported_statistic,LOW,SOURCE_PDF_FOUND_FINAL_REVIEW_PENDING,,سؤال دقیق مشخص شد؛ ۶۴٫۷ درصد کل پاسخگویان برای شبکه‌های اجتماعی خارجی استفاده از VPN را گزارش کرده‌اند
