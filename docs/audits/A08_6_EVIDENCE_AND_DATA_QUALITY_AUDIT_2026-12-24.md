@@ -23,7 +23,7 @@ The committed `command-workbooks.json` contains six workbook snapshots, 33 sheet
 ### 3. Access normalization: a previously unmeasured class of 234 fractional port values
 The normalized access JSON reports 12 speed tables (373 company rows), 14 port tables (434 province rows), zero unmapped provinces, and 39 fractional speed cells held as issues. The 39 count is consistent with the speed validator's scope: it scans speed rows plus reported totals.
 
-A separate scan of the committed normalized JSON found **234 non-integer numeric values in port tables**. These occur in fields named `کل دایری`, `حقوقی`, `حقیقی`, `خانگی` and `تجاری`, including provider and aggregate columns. Example: TD_LTE / IranCell / آذربایجان غربی / row 6 / column N = 34732.98197032075. The existing normalization script does not scan port values for fractional counts. This is a material validation gap, not proof that the original values are wrong: the source workbook formulas and definitions must be inspected. Do not round or overwrite them. Hold affected measures from decision-grade aggregation until explained.
+A separate scan of the committed normalized JSON found **234 non-integer numeric values in province rows plus 9 in reported national total rows, for 243 port values overall**. Of these, 240 occur in TD-LTE (231 provincial + 9 national-total cells) and 3 in WiFi Format. They appear in count/port fields, including active and legal subscriber categories. Example: TD_LTE / IranCell / آذربایجان غربی / row 6 / column N = 34732.98197032075. The earlier normalization QA scanned speed values but did not scan port values for fractional counts. A08.6.5 now retains all 243 values verbatim and quarantines them from use; no rounding or overwriting was performed. Original workbook formulas and metric definitions still need inspection.
 
 The stored QA file claims 49,819 exact source cells were checked and all provincial totals reconciled, but the raw workbooks are absent here; this audit records that as a prior QA claim, not a test rerun in this step.
 
@@ -45,13 +45,13 @@ The public source-admission register has 19 source families and is dated 2026-10
 1. No source numbers were changed, rounded, merged or deleted.
 2. Keep the 130 CRA57 rows visible only with explicit pending-validation labels; do not call them admitted or decision-grade.
 3. Keep all six workbook snapshots and hashes, but label their origin and verification status; move raw workbooks into controlled private evidence custody before claiming reproducibility.
-4. Quarantine the 234 fractional port values from decision-grade aggregation pending source formula review.
-5. Keep the 108 + 67 + 17 platform records as attributed reported evidence; retain the three conflict clusters unresolved.
-6. Reconcile source admission and evidence metadata into one claim-level register with review date, expiry, allowed use and approval owner.
-7. Extend access normalization QA to inspect both speed and port data, with metric-aware rules for integer counts, decimals, ratios and weighted estimates.
+4. Quarantine all 243 fractional port values (234 provincial + 9 national-total) from decision-grade aggregation pending source formula review.\n5. Flag 86 port rows where active exceeds installed (51 provider-level and 35 aggregate-layer pairs), affecting 172 observations; retain as CONFLICTED pending original workbook review.\n6. Reconcile all 2,945 complete active/person/legal triples; observed identity is active = حقیقی + حقوقی with no mismatches, while 2,335 triples contain at least one missing component.
+7. Keep the 108 + 67 + 17 platform records as attributed reported evidence; retain the three conflict clusters unresolved.
+8. Reconcile source admission and evidence metadata into one claim-level register with review date, expiry, allowed use and approval owner.
+9. Extend the repeatable access normalization QA pipeline to inspect both speed and port data, with metric-aware rules for integer counts, decimals, ratios and weighted estimates.
 
 ## Open issue register
 See `A08_6_DATA_QUALITY_ISSUES.csv` for machine-readable findings, severity, decision and required action.
 
 ## Acceptance status
-A08.6 is a static evidence and data-quality audit. It is not a full scientific re-verification of all source PDFs/XLSX files, and it is not a browser/runtime test. All seven findings remain OPEN. The immediate critical blocker is the unexplained 234 fractional port values and the lack of visual QA/admission for the 130 CRA57 indicators.
+A08.6 is a static evidence and data-quality audit. It is not a full scientific re-verification of all source PDFs/XLSX files, and it is not a browser/runtime test. All eight findings remain OPEN. The A08.6.5 shadow migration is schema-validated and CI-tested, but source-level workbook verification remains open. The immediate critical blocker is the unexplained 234 fractional port values and the lack of visual QA/admission for the 130 CRA57 indicators.
