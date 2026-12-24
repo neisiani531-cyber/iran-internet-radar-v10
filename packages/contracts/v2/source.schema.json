@@ -1,0 +1,245 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/neisiani531-cyber/iran-internet-radar-v10/blob/main/packages/contracts/v2/source.schema.json",
+  "title": "Radar Source Record v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id",
+    "source_type",
+    "title",
+    "publisher",
+    "origin",
+    "retrieval",
+    "integrity",
+    "rights",
+    "created_at",
+    "record_status"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string",
+      "pattern": "^SRC-[A-Z0-9][A-Z0-9._-]{2,}$"
+    },
+    "source_type": {
+      "enum": [
+        "OFFICIAL_STATISTICS",
+        "REGULATORY_DOCUMENT",
+        "OPERATOR_REPORT",
+        "SURVEY",
+        "RESEARCH_PAPER",
+        "MONITORING_API",
+        "MEASUREMENT_DATASET",
+        "NEWS_REPORT",
+        "USER_SUPPLIED_FILE",
+        "INTERNAL_RECORD",
+        "OTHER"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publisher": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "origin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "uri_or_identifier",
+        "access_class"
+      ],
+      "properties": {
+        "uri_or_identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "access_class": {
+          "enum": [
+            "PUBLIC_URL",
+            "PRIVATE_FILE",
+            "PROJECT_FILE",
+            "API_ENDPOINT",
+            "DATABASE_RECORD",
+            "USER_PROVIDED",
+            "OFFLINE_ARCHIVE",
+            "UNKNOWN"
+          ]
+        },
+        "repository_path": {
+          "type": "string"
+        },
+        "original_filename": {
+          "type": "string"
+        },
+        "source_owner": {
+          "type": "string"
+        }
+      }
+    },
+    "publication": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "published_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "language": {
+          "type": "string"
+        },
+        "pages": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      }
+    },
+    "retrieval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "retrieved_at",
+        "retrieval_status"
+      ],
+      "properties": {
+        "retrieved_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "retrieval_status": {
+          "enum": [
+            "RETRIEVED",
+            "USER_SUPPLIED",
+            "PARTIAL",
+            "ACCESS_DENIED",
+            "NOT_RETRIEVED",
+            "OFFLINE_ONLY"
+          ]
+        },
+        "retrieval_method": {
+          "type": "string"
+        },
+        "http_status": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 100,
+          "maximum": 599
+        },
+        "retrieved_by": {
+          "type": "string"
+        }
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hash_algorithm",
+        "hash_value"
+      ],
+      "properties": {
+        "hash_algorithm": {
+          "enum": [
+            "SHA256",
+            "SHA512",
+            "MD5_LEGACY",
+            "NONE"
+          ]
+        },
+        "hash_value": {
+          "type": "string"
+        },
+        "byte_size": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "immutable_copy_uri": {
+          "type": "string"
+        }
+      }
+    },
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "access_rights",
+        "redistribution"
+      ],
+      "properties": {
+        "access_rights": {
+          "enum": [
+            "PUBLIC",
+            "LICENSED",
+            "RESTRICTED",
+            "CONFIDENTIAL",
+            "PERSONAL_DATA",
+            "UNKNOWN"
+          ]
+        },
+        "redistribution": {
+          "enum": [
+            "REDISTRIBUTABLE",
+            "METADATA_ONLY",
+            "INTERNAL_USE",
+            "PROHIBITED",
+            "UNKNOWN"
+          ]
+        },
+        "license": {
+          "type": "string"
+        },
+        "privacy_review": {
+          "enum": [
+            "NOT_REQUIRED",
+            "PENDING",
+            "PASSED",
+            "FAILED"
+          ]
+        }
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "record_status": {
+      "enum": [
+        "ACTIVE",
+        "SUPERSEDED",
+        "WITHDRAWN",
+        "QUARANTINED"
+      ]
+    },
+    "supersedes_source_id": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
