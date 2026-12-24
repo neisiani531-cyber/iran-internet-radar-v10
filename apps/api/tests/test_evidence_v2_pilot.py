@@ -18,6 +18,7 @@ def _schema(name):
 def test_platform_pilot_records_validate_against_v2_contracts():
     bundle = json.loads(FIXTURE.read_text(encoding="utf-8"))
     assert bundle["migration_mode"] == "SHADOW_PILOT_NOT_PRODUCTION"
+    assert len(bundle["observations"]) == 2
     for record_type in ("sources", "indicators", "observations", "claims", "assessments"):
         assert bundle[record_type], f"pilot has no {record_type}"
     validators = {
