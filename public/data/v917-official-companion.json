@@ -24,7 +24,13 @@
       "drop4g": 0.23,
       "m2m": 7410760,
       "roamingCountries": 140,
-      "roamingOperators": 325
+      "roamingOperators": 325,
+      "downloadSpeed3g": 4.26,
+      "downloadSpeed4g": 22.78,
+      "deprecated_legacy_fields": {
+        "ping3g": "Alias of downloadSpeed3g; not latency.",
+        "ping4g": "Alias of downloadSpeed4g; not latency."
+      }
     },
     {
       "id": "mtn",
@@ -47,7 +53,13 @@
       "drop4g": 0.22,
       "m2m": 2931902,
       "roamingCountries": 132,
-      "roamingOperators": 256
+      "roamingOperators": 256,
+      "downloadSpeed3g": 2.84,
+      "downloadSpeed4g": 16.07,
+      "deprecated_legacy_fields": {
+        "ping3g": "Alias of downloadSpeed3g; not latency.",
+        "ping4g": "Alias of downloadSpeed4g; not latency."
+      }
     },
     {
       "id": "rightel",
@@ -70,7 +82,13 @@
       "drop4g": 0.16,
       "m2m": 20050,
       "roamingCountries": 134,
-      "roamingOperators": 190
+      "roamingOperators": 190,
+      "downloadSpeed3g": 3.82,
+      "downloadSpeed4g": 19.39,
+      "deprecated_legacy_fields": {
+        "ping3g": "Alias of downloadSpeed3g; not latency.",
+        "ping4g": "Alias of downloadSpeed4g; not latency."
+      }
     }
   ],
   "fiber_coverage_history": [
@@ -213,5 +231,17 @@
     "fiber_periods": 10,
     "technologies": 4,
     "quality_rows": 4
+  },
+  "semantic_corrections": {
+    "page": 27,
+    "legacy_fields": [
+      "ping3g",
+      "ping4g"
+    ],
+    "canonical_fields": [
+      "downloadSpeed3g",
+      "downloadSpeed4g"
+    ],
+    "meaning": "Download/data-transfer throughput in Mbps; distinct from RTT/Jitter on page 14."
   }
 }
