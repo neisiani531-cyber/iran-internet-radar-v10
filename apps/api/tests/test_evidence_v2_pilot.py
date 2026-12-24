@@ -284,3 +284,49 @@ def test_fixed_access_migration_records_pass_all_v2_schemas_and_remain_shadow_on
                 for error in validator.iter_errors(record):
                     errors.append(f"{path.name}:{record_type}[{index}] {error.json_path}: {error.message}")
     assert not errors, "\\n".join(errors)
+
+
+def test_cra57_page19_satellite_bandwidth_correction_preserves_raw_lineage():
+    catalog = json.loads((ROOT / "public/data/v917-official-catalog.json").read_text(encoding="utf-8"))
+    raw = json.loads((ROOT / "data/legacy-intake/cra57-v917-official-catalog.source.json").read_text(encoding="utf-8"))
+    corrected = next(x for x in catalog["observations"] if x["id"] == "CRA57-SAT-MHZ")
+    original = next(x for x in raw["observations"] if x["id"] == "CRA57-SAT-MHZ")
+    assert corrected["value"] == 32.01
+    assert corrected["unit"] == "MHz"
+    assert original["value"] == 320.01
+    assert "physical page 19" in corrected["note"]
+
+
+def test_cra57_page27_download_throughput_is_not_mislabeled_as_latency():
+    catalog = json.loads((ROOT / "public/data/v917-official-catalog.json").read_text(encoding="utf-8"))
+    expected = {
+        "CRA57-MCI-ping3g": 4.26, "CRA57-MCI-ping4g": 22.78,
+        "CRA57-MTN-ping3g": 2.84, "CRA57-MTN-ping4g": 16.07,
+        "CRA57-RIGHTEL-ping3g": 3.82, "CRA57-RIGHTEL-ping4g": 19.39,
+    }
+    by_id = {x["id"]: x for x in catalog["observations"]}
+    for key, value in expected.items():
+        row = by_id[key]
+        assert row["value"] == value
+        assert row["unit"] == "Mbps"
+        assert row["canonical_measure"] in {"download_throughput_3g", "download_throughput_4g"}
+        assert "not latency" in row["note"]
+        assert "download throughput" in row["en"].lower()
+    comparison = json.loads((ROOT / "public/data/cra57-operator-comparison.json").read_text(encoding="utf-8"))
+    metrics = {x["key"]: x for x in comparison["metrics"]}
+    for key in ("ping3g", "ping4g"):
+        assert metrics[key]["semantic_measure"] == "download_throughput"
+        assert metrics[key]["canonical_key"] == f"download_throughput_{key[-2:]}"
+
+
+def test_cra57_original_pdf_recovery_and_visual_qa_register_is_consistent():
+    corrections = json.loads((ROOT / "data/quality-overrides/CRA57_130_VISUAL_QA_CORRECTIONS.json").read_text(encoding="utf-8"))
+    matrix = json.loads((ROOT / "docs/audits/cra57-indicator-to-ui-matrix.json").read_text(encoding="utf-8"))
+    assert corrections["source"]["pages"] == 28
+    assert corrections["source"]["byte_size"] == 2518778
+    assert corrections["source"]["sha256"] == "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210"
+    reviewed = [x for x in matrix["indicators"] if x.get("visual_qa_evidence", {}).get("audit_id") == "A08.6.6-CRA57-PDF-RECOVERY"]
+    assert len(reviewed) == 72
+    sat = next(x for x in reviewed if x["id"] == "CRA57-SAT-MHZ")
+    assert sat["verified_value"] == 32.01
+    assert sat["transcribed_value"] == 320.01
