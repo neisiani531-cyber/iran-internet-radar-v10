@@ -218,14 +218,28 @@ def test_all_fixed_access_port_shards_preserve_every_column_and_value():
         for obs in bundle["observations"]:
             assert obs["observation_id"] not in all_obs
             all_obs[obs["observation_id"]] = obs
-            assert obs["quality_state"] in {"TRANSCRIBED_UNVERIFIED", "QUARANTINED"}
+            assert obs["quality_state"] in {"TRANSCRIBED_UNVERIFIED", "QUARANTINED", "CONFLICTED"}
             assert obs["allowed_use"] in (["RESEARCH_CONTEXT"], ["NOT_FOR_USE"])
     expected = 0
     expected_quarantine = 0
+    expected_conflicts = set()
     for s in legacy["ports"]:
         assert sorted(columns_by_sheet[s["id"]]) == sorted(x["column"] for x in s["columns"])
         rows = s["rows"] + [{**s["total"], "_aggregate": True, "province": "مجموع گزارش‌شده کشوری", "iso": "IR"}]
-        for ri, row in enumerate(rows):
+        provider_groups = {}
+        for ci, column in enumerate(s["columns"]):
+            provider_groups.setdefault(column["provider"], []).append((ci, column))
+        for row in rows:
+            for provider, entries in provider_groups.items():
+                installed = next(((i, c) for i, c in entries if c["metric"] == "کل منصوبه"), None)
+                active = next(((i, c) for i, c in entries if c["metric"] in {"کل دایری", "کل دايري"}), None)
+                if installed and active:
+                    iv, av = row["values"][installed[0]], row["values"][active[0]]
+                    if iv is not None and av is not None and av > iv + 1e-6:
+                        geo = "TOTAL" if row.get("_aggregate") else row["iso"]
+                        expected_conflicts.add(f"OBS-{s['id'].upper()}-{geo}-C{installed[1]['column']:03d}")
+                        expected_conflicts.add(f"OBS-{s['id'].upper()}-{geo}-C{active[1]['column']:03d}")
+        for row in rows:
             for ci, column in enumerate(s["columns"]):
                 value = row["values"][ci]
                 if value is None:
@@ -236,7 +250,10 @@ def test_all_fixed_access_port_shards_preserve_every_column_and_value():
                 obs = all_obs[oid]
                 assert obs["value"] == value
                 assert obs["indicator_id"] == f"IND-PORT-{s['id'].upper()}-C{column['column']:03d}"
-                if isinstance(value, (int, float)) and not float(value).is_integer():
+                if oid in expected_conflicts:
+                    assert obs["quality_state"] == "CONFLICTED"
+                    assert obs["allowed_use"] == ["RESEARCH_CONTEXT"]
+                elif isinstance(value, (int, float)) and not float(value).is_integer():
                     expected_quarantine += 1
                     assert obs["quality_state"] == "QUARANTINED"
                     assert obs["allowed_use"] == ["NOT_FOR_USE"]
@@ -244,6 +261,7 @@ def test_all_fixed_access_port_shards_preserve_every_column_and_value():
                     assert obs["quality_state"] == "TRANSCRIBED_UNVERIFIED"
     assert expected == len(all_obs) == 33252
     assert expected_quarantine == 243
+    assert len(expected_conflicts) == 172
 
 
 def test_fixed_access_migration_records_pass_all_v2_schemas_and_remain_shadow_only():
