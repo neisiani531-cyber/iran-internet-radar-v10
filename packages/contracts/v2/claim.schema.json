@@ -37,19 +37,24 @@
       "additionalProperties": false,
       "required": [
         "geography",
-        "time_start",
-        "time_end"
+        "period_label"
       ],
       "properties": {
         "geography": {
           "type": "string"
         },
         "time_start": {
-          "type": "string",
+          "type": [
+            "string",
+            "null"
+          ],
           "format": "date"
         },
         "time_end": {
-          "type": "string",
+          "type": [
+            "string",
+            "null"
+          ],
           "format": "date"
         },
         "population": {
@@ -60,6 +65,10 @@
           "items": {
             "type": "string"
           }
+        },
+        "period_label": {
+          "type": "string",
+          "minLength": 1
         }
       }
     },
