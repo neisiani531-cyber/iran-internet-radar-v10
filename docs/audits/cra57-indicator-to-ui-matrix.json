@@ -54,7 +54,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -62,8 +62,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MOB-1404",
@@ -74,7 +80,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -82,8 +88,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MOB-PEN",
@@ -94,7 +106,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": true,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -102,8 +114,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MOB-GROWTH",
@@ -114,7 +132,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -122,8 +140,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MOBB-1405",
@@ -134,7 +158,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -142,8 +166,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MOBB-1404",
@@ -154,7 +184,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -162,8 +192,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MOBB-PEN",
@@ -174,7 +210,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": true,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -182,8 +218,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MOBB-GROWTH",
@@ -194,7 +236,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -202,8 +244,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-FIXEDTEL-1405",
@@ -214,7 +262,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -222,8 +270,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-FIXEDTEL-1404",
@@ -234,7 +288,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -242,8 +296,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-FIXEDTEL-PEN",
@@ -254,7 +314,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": true,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -262,8 +322,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-FIXEDTEL-GROWTH",
@@ -274,7 +340,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -282,8 +348,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-FIXBB-1405",
@@ -294,7 +366,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -302,8 +374,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-FIXBB-1404",
@@ -314,7 +392,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -322,8 +400,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-FIXBB-PEN",
@@ -334,7 +418,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": true,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -342,8 +426,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-FIXBB-GROWTH",
@@ -354,7 +444,7 @@
       "source": "CRA57",
       "source_page": 3,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -362,8 +452,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 3,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-FIBER-COV-۱۴۰۲-۴",
@@ -574,7 +670,7 @@
       "source": "CRA57",
       "source_page": 5,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -582,8 +678,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 5,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-VOICE-AVG",
@@ -594,7 +696,7 @@
       "source": "CRA57",
       "source_page": 5,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -602,8 +704,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 5,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-SMS-TOTAL",
@@ -614,7 +722,7 @@
       "source": "CRA57",
       "source_page": 5,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -622,8 +730,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 5,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-SMS-AVG",
@@ -634,7 +748,7 @@
       "source": "CRA57",
       "source_page": 5,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -642,8 +756,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 5,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RURAL-TELE",
@@ -994,7 +1114,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1002,8 +1122,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MCI-sites4g",
@@ -1034,7 +1160,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": true,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1042,8 +1168,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MCI-coverage3g",
@@ -1054,7 +1186,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": true,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1062,8 +1194,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MCI-roadKm",
@@ -1074,7 +1212,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1082,8 +1220,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MCI-villages",
@@ -1094,7 +1238,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1102,8 +1246,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MCI-cities4g",
@@ -1114,7 +1264,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1122,8 +1272,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MCI-ping3g",
@@ -1134,7 +1290,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1142,8 +1298,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MCI-ping4g",
@@ -1154,7 +1316,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1162,8 +1324,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MCI-success3g",
@@ -1174,7 +1342,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1182,8 +1350,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MCI-success4g",
@@ -1194,7 +1368,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1202,8 +1376,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MCI-drop3g",
@@ -1214,7 +1394,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1222,8 +1402,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MCI-drop4g",
@@ -1234,7 +1420,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1242,8 +1428,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MCI-m2m",
@@ -1334,7 +1526,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1342,8 +1534,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MTN-sites4g",
@@ -1374,7 +1572,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": true,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1382,8 +1580,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MTN-coverage3g",
@@ -1394,7 +1598,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": true,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1402,8 +1606,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MTN-roadKm",
@@ -1414,7 +1624,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1422,8 +1632,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MTN-villages",
@@ -1434,7 +1650,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1442,8 +1658,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MTN-cities4g",
@@ -1454,7 +1676,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1462,8 +1684,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MTN-ping3g",
@@ -1474,7 +1702,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1482,8 +1710,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MTN-ping4g",
@@ -1494,7 +1728,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1502,8 +1736,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MTN-success3g",
@@ -1514,7 +1754,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1522,8 +1762,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MTN-success4g",
@@ -1534,7 +1780,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1542,8 +1788,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MTN-drop3g",
@@ -1554,7 +1806,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1562,8 +1814,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MTN-drop4g",
@@ -1574,7 +1832,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1582,8 +1840,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-MTN-m2m",
@@ -1674,7 +1938,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1682,8 +1946,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RIGHTEL-sites4g",
@@ -1714,7 +1984,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": true,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1722,8 +1992,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RIGHTEL-coverage3g",
@@ -1734,7 +2010,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": true,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1742,8 +2018,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RIGHTEL-roadKm",
@@ -1754,7 +2036,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1762,8 +2044,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RIGHTEL-villages",
@@ -1774,7 +2062,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1782,8 +2070,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RIGHTEL-cities4g",
@@ -1794,7 +2088,7 @@
       "source": "CRA57",
       "source_page": 10,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1802,8 +2096,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 10,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RIGHTEL-ping3g",
@@ -1814,7 +2114,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1822,8 +2122,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RIGHTEL-ping4g",
@@ -1834,7 +2140,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1842,8 +2148,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RIGHTEL-success3g",
@@ -1854,7 +2166,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1862,8 +2174,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RIGHTEL-success4g",
@@ -1874,7 +2192,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1882,8 +2200,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RIGHTEL-drop3g",
@@ -1894,7 +2218,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1902,8 +2226,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RIGHTEL-drop4g",
@@ -1914,7 +2244,7 @@
       "source": "CRA57",
       "source_page": 27,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -1922,8 +2252,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 27,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RIGHTEL-m2m",
@@ -1994,7 +2330,7 @@
       "source": "CRA57",
       "source_page": 14,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2002,8 +2338,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 14,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-JITTER-fixed-domestic",
@@ -2014,7 +2356,7 @@
       "source": "CRA57",
       "source_page": 14,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2022,8 +2364,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 14,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RTT-fixed-international",
@@ -2034,7 +2382,7 @@
       "source": "CRA57",
       "source_page": 14,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2042,8 +2390,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 14,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-JITTER-fixed-international",
@@ -2054,7 +2408,7 @@
       "source": "CRA57",
       "source_page": 14,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2062,8 +2416,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 14,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RTT-mobile-domestic",
@@ -2074,7 +2434,7 @@
       "source": "CRA57",
       "source_page": 14,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2082,8 +2442,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 14,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-JITTER-mobile-domestic",
@@ -2094,7 +2460,7 @@
       "source": "CRA57",
       "source_page": 14,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2102,8 +2468,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 14,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-RTT-mobile-international",
@@ -2114,7 +2486,7 @@
       "source": "CRA57",
       "source_page": 14,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2122,8 +2494,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 14,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-JITTER-mobile-international",
@@ -2134,7 +2512,7 @@
       "source": "CRA57",
       "source_page": 14,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2142,8 +2520,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 14,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-VOICE-MCI",
@@ -2274,7 +2658,7 @@
       "source": "CRA57",
       "source_page": 11,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2282,8 +2666,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 11,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-M2M-MTN",
@@ -2294,7 +2684,7 @@
       "source": "CRA57",
       "source_page": 11,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2302,8 +2692,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 11,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-M2M-RIGHTEL",
@@ -2314,7 +2710,7 @@
       "source": "CRA57",
       "source_page": 11,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2322,8 +2718,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 11,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-4G-SITES-MCI",
@@ -2334,7 +2736,7 @@
       "source": "CRA57",
       "source_page": 11,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2342,8 +2744,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 11,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-4G-SITES-MTN",
@@ -2354,7 +2762,7 @@
       "source": "CRA57",
       "source_page": 11,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2362,8 +2770,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 11,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-4G-SITES-RIGHTEL",
@@ -2374,7 +2788,7 @@
       "source": "CRA57",
       "source_page": 11,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2382,8 +2796,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 11,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-COMP-MOBILEVOICE",
@@ -2614,7 +3034,7 @@
       "source": "CRA57",
       "source_page": 19,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_VISUAL_VERIFIED_PENDING_DEFINITION_REVIEW",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2622,8 +3042,14 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "page_image_reviewed",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 19,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      }
     },
     {
       "id": "CRA57-SAT-MHZ",
@@ -2634,7 +3060,7 @@
       "source": "CRA57",
       "source_page": 19,
       "source_status": "OFFICIAL_PDF",
-      "source_admission": "SOURCE_TRANSCRIPTION_PENDING_VISUAL_QA",
+      "source_admission": "SOURCE_TRANSCRIPTION_CORRECTION_REQUIRED",
       "denominator_documented": false,
       "method_documented": true,
       "ui_catalog": "src/OfficialCatalog.tsx",
@@ -2642,8 +3068,31 @@
       "ui_command": "src/OfficialIntelligence.tsx",
       "ui_command_coverage": "group_inventory_only",
       "api_per_indicator": "not_verified",
-      "visual_qa": "pending",
-      "decision_use": "not_approved_pending_visual_qa"
+      "visual_qa": "transcription_correction_required",
+      "decision_use": "not_approved_pending_visual_qa",
+      "visual_qa_evidence": {
+        "pdf_sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
+        "physical_page": 19,
+        "audit_id": "A08.6.6-CRA57-PDF-RECOVERY",
+        "review_date": "2026-12-24"
+      },
+      "verified_value": 32.01,
+      "transcribed_value": 320.01
     }
-  ]
+  ],
+  "visual_qa_progress": {
+    "pages_image_reviewed": [
+      3,
+      5,
+      10,
+      11,
+      14,
+      19,
+      27
+    ],
+    "indicators_on_reviewed_pages": 72,
+    "indicator_total": 130,
+    "scope": "Partial; only listed pages manually inspected. Denominator/method review remains separate.",
+    "last_audit": "A08.6.6-CRA57-PDF-RECOVERY"
+  }
 }
