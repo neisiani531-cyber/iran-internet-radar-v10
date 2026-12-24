@@ -83,3 +83,44 @@ def test_full_platform_migration_preserves_legacy_rows_and_blocks_unsafe_promoti
         "PLATFORM-DISCREPANCY-01", "PLATFORM-DISCREPANCY-02", "PLATFORM-DISCREPANCY-03"
     }
     assert len(bundle["discrepancy_register"]) == 3
+
+
+def test_cra57_130_indicator_registry_is_metadata_only():
+    fixture = ROOT / "data" / "migration-pilots" / "A08_6_4_cra57_metadata_registry.json"
+    bundle = json.loads(fixture.read_text(encoding="utf-8"))
+    assert len(bundle["legacy_catalog_records"]) == 130
+    assert len(bundle["indicators"]) == 130
+    assert bundle["observations"] == []
+    assert all(x["status"] == "DRAFT" for x in bundle["indicators"])
+    assert bundle["migration_mode"] == "METADATA_CANDIDATES_ONLY_NO_OBSERVATIONS"
+    validator = _schema("indicator")
+    errors = [f"{i} {e.json_path}: {e.message}" for i, x in enumerate(bundle["indicators"]) for e in validator.iter_errors(x)]
+    assert not errors, "\\n".join(errors)
+    assert bundle["assessments"][0]["decision"] == "HOLD"
+    assert bundle["assessments"][0]["allowed_use"] == ["NOT_FOR_USE"]
+
+
+def test_adsl_fixed_access_sheet_pilot_preserves_cells_and_aggregate_lineage():
+    fixture = ROOT / "data" / "migration-pilots" / "A08_6_4_adsl_fixed_access_sheet.json"
+    bundle = json.loads(fixture.read_text(encoding="utf-8"))
+    assert len(bundle["indicators"]) == 24
+    assert len(bundle["observations"]) == 406
+    assert len(bundle["assessments"]) == 406
+    assert bundle["migration_metadata"]["provider_rows"] == 22
+    assert bundle["migration_metadata"]["original_xlsx_available"] is False
+    assert all(x["quality_state"] == "TRANSCRIBED_UNVERIFIED" for x in bundle["observations"])
+    assert all(x["allowed_use"] == ["RESEARCH_CONTEXT"] for x in bundle["observations"])
+    assert any(x["geography"]["code"] == "REPORTED_TOTAL" for x in bundle["observations"])
+    assert all(x["status"] == "DRAFT" for x in bundle["indicators"])
+    validators = {
+        "sources": _schema("source"),
+        "indicators": _schema("indicator"),
+        "observations": _schema("observation"),
+        "assessments": _schema("assessment"),
+    }
+    errors = []
+    for record_type, validator in validators.items():
+        for index, record in enumerate(bundle[record_type]):
+            for error in validator.iter_errors(record):
+                errors.append(f"{record_type}[{index}] {error.json_path}: {error.message}")
+    assert not errors, "\\n".join(errors)
