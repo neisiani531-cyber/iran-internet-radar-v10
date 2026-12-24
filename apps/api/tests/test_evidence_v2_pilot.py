@@ -124,3 +124,5 @@ def test_adsl_fixed_access_sheet_pilot_preserves_cells_and_aggregate_lineage():
             for error in validator.iter_errors(record):
                 errors.append(f"{record_type}[{index}] {error.json_path}: {error.message}")
     assert not errors, "\\n".join(errors)
+
+# Re-run contract validation after canonical SHA256 source hash enum correction.
