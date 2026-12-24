@@ -831,14 +831,15 @@
       "page": 27,
       "period": "1405-Q1",
       "label": "همراه اول | سرعت دانلود 3G",
-      "en": "MCI ping3g",
+      "en": "MCI download throughput 3G",
       "value": 4.26,
       "unit": "Mbps",
       "denominator": "طبق تعریف صفحه منبع",
       "method": "مطابق تعاریف و جداول فصلنامه ۵۷؛ برای تفسیر به اصل صفحه مراجعه شود",
-      "note": "",
+      "note": "Legacy identifier contains ping, but CRA57 page 27 defines this measure as download/data-transfer throughput in Mbps, not latency. See A08.6.6.",
       "status": "OFFICIAL_PDF",
-      "source": "CRA57"
+      "source": "CRA57",
+      "canonical_measure": "download_throughput_3g"
     },
     {
       "id": "CRA57-MCI-ping4g",
@@ -846,14 +847,15 @@
       "page": 27,
       "period": "1405-Q1",
       "label": "همراه اول | سرعت دانلود 4G",
-      "en": "MCI ping4g",
+      "en": "MCI download throughput 4G",
       "value": 22.78,
       "unit": "Mbps",
       "denominator": "طبق تعریف صفحه منبع",
       "method": "مطابق تعاریف و جداول فصلنامه ۵۷؛ برای تفسیر به اصل صفحه مراجعه شود",
-      "note": "",
+      "note": "Legacy identifier contains ping, but CRA57 page 27 defines this measure as download/data-transfer throughput in Mbps, not latency. See A08.6.6.",
       "status": "OFFICIAL_PDF",
-      "source": "CRA57"
+      "source": "CRA57",
+      "canonical_measure": "download_throughput_4g"
     },
     {
       "id": "CRA57-MCI-success3g",
@@ -1086,14 +1088,15 @@
       "page": 27,
       "period": "1405-Q1",
       "label": "ایرانسل | سرعت دانلود 3G",
-      "en": "Irancell ping3g",
+      "en": "Irancell download throughput 3G",
       "value": 2.84,
       "unit": "Mbps",
       "denominator": "طبق تعریف صفحه منبع",
       "method": "مطابق تعاریف و جداول فصلنامه ۵۷؛ برای تفسیر به اصل صفحه مراجعه شود",
-      "note": "",
+      "note": "Legacy identifier contains ping, but CRA57 page 27 defines this measure as download/data-transfer throughput in Mbps, not latency. See A08.6.6.",
       "status": "OFFICIAL_PDF",
-      "source": "CRA57"
+      "source": "CRA57",
+      "canonical_measure": "download_throughput_3g"
     },
     {
       "id": "CRA57-MTN-ping4g",
@@ -1101,14 +1104,15 @@
       "page": 27,
       "period": "1405-Q1",
       "label": "ایرانسل | سرعت دانلود 4G",
-      "en": "Irancell ping4g",
+      "en": "Irancell download throughput 4G",
       "value": 16.07,
       "unit": "Mbps",
       "denominator": "طبق تعریف صفحه منبع",
       "method": "مطابق تعاریف و جداول فصلنامه ۵۷؛ برای تفسیر به اصل صفحه مراجعه شود",
-      "note": "",
+      "note": "Legacy identifier contains ping, but CRA57 page 27 defines this measure as download/data-transfer throughput in Mbps, not latency. See A08.6.6.",
       "status": "OFFICIAL_PDF",
-      "source": "CRA57"
+      "source": "CRA57",
+      "canonical_measure": "download_throughput_4g"
     },
     {
       "id": "CRA57-MTN-success3g",
@@ -1341,14 +1345,15 @@
       "page": 27,
       "period": "1405-Q1",
       "label": "رایتل | سرعت دانلود 3G",
-      "en": "Rightel ping3g",
+      "en": "Rightel download throughput 3G",
       "value": 3.82,
       "unit": "Mbps",
       "denominator": "طبق تعریف صفحه منبع",
       "method": "مطابق تعاریف و جداول فصلنامه ۵۷؛ برای تفسیر به اصل صفحه مراجعه شود",
-      "note": "",
+      "note": "Legacy identifier contains ping, but CRA57 page 27 defines this measure as download/data-transfer throughput in Mbps, not latency. See A08.6.6.",
       "status": "OFFICIAL_PDF",
-      "source": "CRA57"
+      "source": "CRA57",
+      "canonical_measure": "download_throughput_3g"
     },
     {
       "id": "CRA57-RIGHTEL-ping4g",
@@ -1356,14 +1361,15 @@
       "page": 27,
       "period": "1405-Q1",
       "label": "رایتل | سرعت دانلود 4G",
-      "en": "Rightel ping4g",
+      "en": "Rightel download throughput 4G",
       "value": 19.39,
       "unit": "Mbps",
       "denominator": "طبق تعریف صفحه منبع",
       "method": "مطابق تعاریف و جداول فصلنامه ۵۷؛ برای تفسیر به اصل صفحه مراجعه شود",
-      "note": "",
+      "note": "Legacy identifier contains ping, but CRA57 page 27 defines this measure as download/data-transfer throughput in Mbps, not latency. See A08.6.6.",
       "status": "OFFICIAL_PDF",
-      "source": "CRA57"
+      "source": "CRA57",
+      "canonical_measure": "download_throughput_4g"
     },
     {
       "id": "CRA57-RIGHTEL-success3g",
@@ -1957,11 +1963,11 @@
       "period": "1405-Q1",
       "label": "پهنای باند ماهواره مصرف‌شده",
       "en": "Satellite bandwidth",
-      "value": 320.01,
+      "value": 32.01,
       "unit": "MHz",
       "denominator": "طبق تعریف صفحه منبع",
       "method": "مطابق تعاریف و جداول فصلنامه ۵۷؛ برای تفسیر به اصل صفحه مراجعه شود",
-      "note": "",
+      "note": "Corrected from legacy transcription 320.01 to 32.01 MHz after visual verification of original CRA57 No.57, physical page 19. Raw legacy source retained at data/legacy-intake/cra57-v917-official-catalog.source.json; see A08.6.6 correction register.",
       "status": "OFFICIAL_PDF",
       "source": "CRA57"
     }
