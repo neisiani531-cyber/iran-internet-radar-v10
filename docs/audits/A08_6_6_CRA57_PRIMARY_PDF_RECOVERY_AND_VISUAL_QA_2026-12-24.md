@@ -16,7 +16,7 @@ The original 28-page CRA57 Spring 1405 PDF was recovered from the embedded `data
 - Recovered source file is retained in the current project Library/runtime evidence area; it has not yet been added as a binary Git object.
 
 ## First visual review
-Rendered and manually inspected physical pages 3, 5, 10, 11, 14, 19 and 27. These pages contain 72 of the 130 indicator inventory rows. The text layer yielded exact numeric-token matches for 102/130 values across all cited pages. The 28 misses were concentrated on the seven pages rendered for visual inspection; most are text extraction/layout or decimal-format differences. This review does not certify the other pages visually.
+Rendered and manually inspected all 18 physical pages cited by the 130-indicator inventory: 3, 4, 5, 6, 10, 11, 12, 13, 14, 18, 19, 22, 23, 24, 25, 26, 27 and 28. This covers all 130 indicator rows. The text layer yielded exact numeric-token matches for 102/130 values. The remaining 28 values were visually checked on page images; 27 match the PDF and one is the confirmed satellite-bandwidth transcription error. Thus 129/130 source values agree with the extracted inventory; one correction is required. This completes value-level page-image QA for the full 130-row inventory, but not denominator/method/definition admission.
 
 ## Confirmed transcription correction
 On physical page 19, the table reports satellite bandwidth consumption as **32.01 MHz** (Persian digits: ۳۲/۰۱). The existing extracted inventory records **320.01 MHz**. This is a confirmed decimal-place transcription error. Preserve the old value in the raw lineage, but use 32.01 in any corrected canonical row after a traceable correction is applied.
@@ -25,9 +25,8 @@ On physical page 19, the table reports satellite bandwidth consumption as **32.0
 Physical page 27 is headed “سرعت انتقال داده مشترکین در نسل سوم/چهارم (Mbps)” and reports download/data-transfer throughput. Six existing identifiers use the legacy `ping3g` / `ping4g` names despite the values being Mbps throughput. They are not ping or RTT measurements. Keep the legacy IDs as aliases only; canonical semantics must be `download_throughput_3g` and `download_throughput_4g`. Physical page 14 separately reports RTT and Jitter in milliseconds.
 
 ## What remains unapproved
-- Only 7/28 pages and 72/130 indicators were manually image-reviewed in this cycle.
-- The other 58 indicators still need page-image verification.
-- Denominators, population definitions, calculation methods, period boundaries, and source table notes require indicator-level review even where the value itself matches.
+- All 130 indicator values have now been checked against the images of their cited source pages; one confirmed correction is recorded and applied to the canonical V9.17 catalog on this audit branch.
+- Denominators, population definitions, calculation methods, period boundaries, and source table notes still require indicator-level review even where the value matches.
 - No decision-grade use is approved by this audit note.
 - The recovered PDF's SHA-256 is computed from recovered bytes; the hash of an independently obtained CRA-hosted original has not been compared.
 
