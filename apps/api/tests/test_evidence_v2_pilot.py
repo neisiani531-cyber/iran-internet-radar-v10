@@ -189,6 +189,9 @@ def test_all_fixed_access_speed_shards_validate_and_reconcile_to_legacy_source()
                 obs = all_obs[oid]
                 assert obs["value"] == value
                 assert obs["indicator_id"] == index_to_indicator[idx]
+                if not row.get("_aggregate"):
+                    assert obs["geography"]["code"] == f"OP-{s['id'].upper()}-R{row['row']}"
+                    assert obs["geography"]["code"] != "OP-UNKNOWN"
                 if isinstance(value, (int, float)) and not float(value).is_integer():
                     expected_quarantine += 1
                     assert obs["quality_state"] == "QUARANTINED"
