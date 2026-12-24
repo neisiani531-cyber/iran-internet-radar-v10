@@ -20,17 +20,28 @@
   "visual_qa": {
     "reviewed_physical_pages": [
       3,
+      4,
       5,
+      6,
       10,
       11,
+      12,
+      13,
       14,
+      18,
       19,
-      27
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
     ],
-    "indicators_on_reviewed_pages": 72,
+    "indicators_on_reviewed_pages": 130,
     "page_image_review": "MANUAL_VISUAL_REVIEW",
-    "other_pages": "NOT_YET_VISUALLY_REVIEWED",
-    "note": "Text-layer numeric search found 102/130 values on cited pages. The 28 numeric-search misses were concentrated on the seven manually rendered pages; page images were inspected to distinguish extraction/layout misses from transcription errors. This is not a full visual approval of all 130 indicators."
+    "other_pages": "No additional physical pages are cited by the 130-indicator inventory. All 18 cited pages have been rendered and manually inspected.",
+    "note": "All 130 inventory indicators are located on 18 physical pages; all 18 cited pages have now been manually image-reviewed. One confirmed transcription error is recorded (CRA57-SAT-MHZ). This completes value-level visual QA for the 130-row inventory, not denominator/method/definition admission."
   },
   "corrections": [
     {
