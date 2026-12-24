@@ -67,7 +67,8 @@ Files:
 - The full platform migration test suite passed in CI: 57 tests.
 - The first combined CRA57/ADSL run exposed a source hash enum mismatch (`SHA-256` versus canonical `SHA256`). The source metadata was corrected and the validation rerun.
 - A further exact-snapshot preservation test was added to compare each V2 bundle against its archived legacy source file byte-for-JSON-record.
-- Final CI run: pending at time of this report; do not mark the consolidated suite complete until the run concludes successfully.
+- Final CI run: **60 passed, 0 failed** (5 existing warnings). The exact-snapshot preservation tests and all V2 schema validations passed.
+- Workflow: https://github.com/neisiani531-cyber/iran-internet-radar-v10/actions/runs/51606846333
 
 ## 5. Boundaries
 This is not a production migration. No dashboard/API output, V1 data, or default-branch files were changed. No unverified values were promoted to public dashboard, official KPI, or decision-support status.
