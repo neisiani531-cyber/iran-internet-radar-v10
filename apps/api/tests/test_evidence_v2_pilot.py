@@ -107,7 +107,8 @@ def test_adsl_fixed_access_sheet_pilot_preserves_cells_and_aggregate_lineage():
     assert len(bundle["observations"]) == 406
     assert len(bundle["assessments"]) == 406
     assert bundle["migration_metadata"]["provider_rows"] == 22
-    assert bundle["migration_metadata"]["original_xlsx_available"] is False
+    assert bundle["migration_metadata"]["original_xlsx_library_reference_found"] is True
+    assert bundle["migration_metadata"]["original_xlsx_raw_bytes_available"] is False
     assert all(x["quality_state"] == "TRANSCRIBED_UNVERIFIED" for x in bundle["observations"])
     assert all(x["allowed_use"] == ["RESEARCH_CONTEXT"] for x in bundle["observations"])
     assert any(x["geography"]["code"] == "REPORTED_TOTAL" for x in bundle["observations"])
@@ -126,3 +127,20 @@ def test_adsl_fixed_access_sheet_pilot_preserves_cells_and_aggregate_lineage():
     assert not errors, "\\n".join(errors)
 
 # Re-run contract validation after canonical SHA256 source hash enum correction.
+
+
+
+def test_migration_bundles_match_archived_legacy_snapshots_exactly():
+    platform = json.loads((ROOT / "data/migration-pilots/A08_6_4_platform_full_migration.json").read_text(encoding="utf-8"))
+    platform_raw = json.loads((ROOT / "data/legacy-intake/platform-report-complete.source.json").read_text(encoding="utf-8"))
+    assert platform["legacy_records"] == platform_raw["records"]
+
+    cra = json.loads((ROOT / "data/migration-pilots/A08_6_4_cra57_metadata_registry.json").read_text(encoding="utf-8"))
+    cra_raw = json.loads((ROOT / "data/legacy-intake/cra57-v917-official-catalog.source.json").read_text(encoding="utf-8"))
+    assert cra["legacy_catalog_records"] == cra_raw["observations"]
+
+    adsl = json.loads((ROOT / "data/migration-pilots/A08_6_4_adsl_fixed_access_sheet.json").read_text(encoding="utf-8"))
+    access_raw = json.loads((ROOT / "data/legacy-intake/command-access-normalized.source.json").read_text(encoding="utf-8"))
+    assert adsl["legacy_sheet_snapshot"] == next(x for x in access_raw["speed"] if x["sheet"] == "ADSL")
+    assert adsl["migration_metadata"]["row_reconciliation"]["rows_with_all_7_speed_bands_missing"] == 6
+    assert adsl["migration_metadata"]["row_reconciliation"]["overall_sum_difference"] == 0
