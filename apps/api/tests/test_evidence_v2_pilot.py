@@ -144,3 +144,122 @@ def test_migration_bundles_match_archived_legacy_snapshots_exactly():
     assert adsl["legacy_sheet_snapshot"] == next(x for x in access_raw["speed"] if x["sheet"] == "ADSL")
     assert adsl["migration_metadata"]["row_reconciliation"]["rows_with_all_7_speed_bands_missing"] == 6
     assert adsl["migration_metadata"]["row_reconciliation"]["overall_sum_difference"] == 0
+
+
+def test_all_fixed_access_speed_shards_validate_and_reconcile_to_legacy_source():
+    legacy = json.loads((ROOT / "data/legacy-intake/command-access-normalized.source.json").read_text(encoding="utf-8"))
+    fixtures = sorted((ROOT / "data/migration-pilots").glob("A08_6_5_speed_*.json"))
+    assert len(fixtures) == 12
+    bundles = [json.loads(p.read_text(encoding="utf-8")) for p in fixtures]
+    assert sum(len(b["indicators"]) for b in bundles) == 288
+    assert sum(len(b["observations"]) for b in bundles) == 7424
+    all_obs = {}
+    for bundle in bundles:
+        assert bundle["migration_mode"] == "SHADOW_PILOT_NOT_PRODUCTION"
+        s = next(x for x in legacy["speed"] if x["id"] == bundle["migration_metadata"]["sheet_id"])
+        assert bundle["legacy_sheet_snapshot"] == s
+        assert all(x["status"] == "DRAFT" for x in bundle["indicators"])
+        for obs in bundle["observations"]:
+            assert obs["observation_id"] not in all_obs
+            all_obs[obs["observation_id"]] = obs
+    expected = 0
+    expected_quarantine = 0
+    for s in legacy["speed"]:
+        index_to_indicator = {}
+        cats = [("PERSON", "person_index"), ("LEGAL", "legal_index"), ("TOTAL", "total_index")]
+        for bi, band in enumerate(s["bands"], 1):
+            for cat, field in cats:
+                index_to_indicator[band[field]] = f"IND-SPEED-{s['id'].upper()}-B{bi:02d}-{cat}"
+        for cat, _field in cats:
+            index_to_indicator[21 + cats.index((cat, _field))] = f"IND-SPEED-{s['id'].upper()}-OVERALL-{cat}"
+        for ri, row in enumerate(s["rows"] + [{**s["total"], "_aggregate": True, "company": "جمع گزارش‌شده"}]):
+            for idx, value in enumerate(row["values"]):
+                if value is None:
+                    continue
+                expected += 1
+                col = idx + 3
+                def excel_col(n):
+                    out = ""
+                    while n:
+                        n, rem = divmod(n - 1, 26)
+                        out = chr(65 + rem) + out
+                    return out
+                oid = f"OBS-{s['id'].upper()}-{'TOTAL' if row.get('_aggregate') else 'R' + str(row['row'])}-C{excel_col(col)}"
+                assert oid in all_obs
+                obs = all_obs[oid]
+                assert obs["value"] == value
+                assert obs["indicator_id"] == index_to_indicator[idx]
+                if isinstance(value, (int, float)) and not float(value).is_integer():
+                    expected_quarantine += 1
+                    assert obs["quality_state"] == "QUARANTINED"
+                    assert obs["allowed_use"] == ["NOT_FOR_USE"]
+                else:
+                    assert obs["quality_state"] == "TRANSCRIBED_UNVERIFIED"
+    assert expected == len(all_obs) == 7424
+    assert expected_quarantine == 39
+
+
+def test_all_fixed_access_port_shards_preserve_every_column_and_value():
+    legacy = json.loads((ROOT / "data/legacy-intake/command-access-normalized.source.json").read_text(encoding="utf-8"))
+    fixtures = sorted((ROOT / "data/migration-pilots").glob("A08_6_5_port_*.json"))
+    assert len(fixtures) == 36
+    bundles = [json.loads(p.read_text(encoding="utf-8")) for p in fixtures]
+    assert sum(len(b["indicators"]) for b in bundles) == 1309
+    assert sum(len(b["observations"]) for b in bundles) == 33252
+    all_obs = {}
+    columns_by_sheet = {}
+    for bundle in bundles:
+        assert bundle["migration_mode"] == "SHADOW_PILOT_NOT_PRODUCTION"
+        sheet_id = bundle["migration_metadata"]["sheet_id"]
+        columns_by_sheet.setdefault(sheet_id, []).extend(x["column"] for x in bundle["column_snapshot"])
+        for obs in bundle["observations"]:
+            assert obs["observation_id"] not in all_obs
+            all_obs[obs["observation_id"]] = obs
+            assert obs["quality_state"] in {"TRANSCRIBED_UNVERIFIED", "QUARANTINED"}
+            assert obs["allowed_use"] in (["RESEARCH_CONTEXT"], ["NOT_FOR_USE"])
+    expected = 0
+    expected_quarantine = 0
+    for s in legacy["ports"]:
+        assert sorted(columns_by_sheet[s["id"]]) == sorted(x["column"] for x in s["columns"])
+        rows = s["rows"] + [{**s["total"], "_aggregate": True, "province": "مجموع گزارش‌شده کشوری", "iso": "IR"}]
+        for ri, row in enumerate(rows):
+            for ci, column in enumerate(s["columns"]):
+                value = row["values"][ci]
+                if value is None:
+                    continue
+                expected += 1
+                oid = f"OBS-{s['id'].upper()}-{'TOTAL' if row.get('_aggregate') else row['iso']}-C{column['column']:03d}"
+                assert oid in all_obs
+                obs = all_obs[oid]
+                assert obs["value"] == value
+                assert obs["indicator_id"] == f"IND-PORT-{s['id'].upper()}-C{column['column']:03d}"
+                if isinstance(value, (int, float)) and not float(value).is_integer():
+                    expected_quarantine += 1
+                    assert obs["quality_state"] == "QUARANTINED"
+                    assert obs["allowed_use"] == ["NOT_FOR_USE"]
+                else:
+                    assert obs["quality_state"] == "TRANSCRIBED_UNVERIFIED"
+    assert expected == len(all_obs) == 33252
+    assert expected_quarantine == 243
+
+
+def test_fixed_access_migration_records_pass_all_v2_schemas_and_remain_shadow_only():
+    validators = {
+        "sources": _schema("source"),
+        "indicators": _schema("indicator"),
+        "observations": _schema("observation"),
+        "claims": _schema("claim"),
+        "assessments": _schema("assessment"),
+    }
+    fixtures = sorted((ROOT / "data/migration-pilots").glob("A08_6_5_speed_*.json"))
+    fixtures += sorted((ROOT / "data/migration-pilots").glob("A08_6_5_port_*.json"))
+    assert len(fixtures) == 48
+    errors = []
+    for path in fixtures:
+        bundle = json.loads(path.read_text(encoding="utf-8"))
+        assert bundle["migration_mode"] == "SHADOW_PILOT_NOT_PRODUCTION"
+        for record_type, validator in validators.items():
+            for index, record in enumerate(bundle[record_type]):
+                for error in validator.iter_errors(record):
+                    errors.append(f"{path.name}:{record_type}[{index}] {error.json_path}: {error.message}")
+    assert not errors, "\\n".join(errors)
