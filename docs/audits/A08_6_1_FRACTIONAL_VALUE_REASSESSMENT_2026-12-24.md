@@ -30,7 +30,7 @@ The three values are in columns EJ/EK/EL for one provider in Fars:
 - `تجاری`: 28.000000000000007
 - `دایری`: inspect exact source representation; the JSON scan records one non-integer value in this column.
 
-At least the first two are numerically indistinguishable from integers within ordinary floating-point tolerance. They should be classified as likely floating-point artifacts, not substantive fractional counts, pending comparison with the workbook's formula and displayed value.
+All three are numerically indistinguishable from integers within ordinary floating-point tolerance: 1621.9999999999998 (difference 2.27e-13), 28.000000000000007 (difference 7.11e-15), and 1649.9999999999998 (difference 2.27e-13). They should be classified as likely floating-point artifacts, not substantive fractional counts, pending comparison with the workbook's formula and displayed value.
 
 ## Corrected interpretation
 
