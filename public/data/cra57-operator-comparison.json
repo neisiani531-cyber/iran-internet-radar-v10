@@ -239,7 +239,11 @@
           "page": 27,
           "status": "OFFICIAL_PDF"
         }
-      }
+      },
+      "canonical_key": "download_throughput_3g",
+      "semantic_measure": "download_throughput",
+      "display_label": "سرعت دانلود 3G",
+      "note": "Legacy key retained for compatibility; source page 27 reports download throughput in Mbps, not ping/RTT."
     },
     {
       "key": "ping4g",
@@ -265,7 +269,11 @@
           "page": 27,
           "status": "OFFICIAL_PDF"
         }
-      }
+      },
+      "canonical_key": "download_throughput_4g",
+      "semantic_measure": "download_throughput",
+      "display_label": "سرعت دانلود 4G",
+      "note": "Legacy key retained for compatibility; source page 27 reports download throughput in Mbps, not ping/RTT."
     },
     {
       "key": "success3g",
