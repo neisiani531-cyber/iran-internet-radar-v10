@@ -33,7 +33,7 @@ Migration files:
 - 8,636 null cells remain missing; zeros remain explicit.
 - The source includes multiple overlapping layers. A total row is not added to provincial values; provider-level columns are not added to aggregate columns.
 - Column shards are used to keep each migration artifact independently reviewable. The 36 JSON shards cover all 1,309 columns exactly once; each has a corresponding cell-level CSV crosswalk.
-- 243 non-integer values in count/port fields are quarantined: 240 in the TD-LTE port sheet and 3 in WiFi Format. The three WiFi values are within floating-point tolerance of integers (1622, 28, 1650), but are preserved exactly as extracted and not rounded pending original workbook inspection.
+- 243 non-integer values in count/port fields are quarantined: 240 in the TD-LTE port sheet and 3 in WiFi Format. The three WiFi values are within floating-point tolerance of integers (1622, 28, 1650), but are preserved exactly as extracted and not rounded pending original workbook inspection.\n- A separate internal-consistency check found 86 rows where reported active ports exceed reported installed ports (51 provider-level and 35 aggregate-layer cases). The 172 paired observations are marked `CONFLICTED`, not corrected or dropped.\n- Where both active, natural-person, and legal-person values are present, all 2,945 complete triples satisfy active = natural + legal; 2,335 triples have at least one missing component and are excluded from this arithmetic check.\n- A final geography audit replaced non-unique fallback codes for Persian provider names with stable source-sheet/row identifiers. Provider names remain preserved verbatim.
 
 Migration files:
 - `data/migration-pilots/A08_6_5_port_*.json`
