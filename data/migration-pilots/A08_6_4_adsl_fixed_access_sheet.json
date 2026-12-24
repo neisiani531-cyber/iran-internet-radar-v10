@@ -27,7 +27,7 @@
         "retrieved_by": "A08.6.4 ADSL fixed-access sheet pilot"
       },
       "integrity": {
-        "hash_algorithm": "SHA-256",
+        "hash_algorithm": "SHA256",
         "hash_value": "b144309955a3b8c895b635e6017d8fafd99a64534930f183249035e5aa223580",
         "byte_size": null
       },
