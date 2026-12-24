@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/neisiani531-cyber/iran-internet-radar-v10/blob/main/packages/contracts/v2/assessment.schema.json",
+  "title": "Radar Evidence Assessment v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "assessment_id",
+    "target_type",
+    "target_id",
+    "review_status",
+    "checks",
+    "decision",
+    "reviewed_at",
+    "reviewer"
+  ],
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "pattern": "^ASM-[A-Z0-9][A-Z0-9._-]{2,}$"
+    },
+    "target_type": {
+      "enum": [
+        "SOURCE",
+        "OBSERVATION",
+        "CLAIM"
+      ]
+    },
+    "target_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review_status": {
+      "enum": [
+        "NOT_REVIEWED",
+        "IN_REVIEW",
+        "REVIEWED",
+        "REVIEW_EXPIRED"
+      ]
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "check_id",
+          "result"
+        ],
+        "properties": {
+          "check_id": {
+            "enum": [
+              "IDENTITY",
+              "ORIGINALITY",
+              "INTEGRITY",
+              "TRANSCRIPTION",
+              "DEFINITION",
+              "TIME_SCOPE",
+              "GEOGRAPHY",
+              "DENOMINATOR",
+              "METHOD",
+              "REPRODUCIBILITY",
+              "INDEPENDENCE",
+              "CONFLICTS",
+              "RIGHTS_PRIVACY",
+              "UNCERTAINTY"
+            ]
+          },
+          "result": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "PARTIAL",
+              "NOT_APPLICABLE",
+              "NOT_CHECKED"
+            ]
+          },
+          "evidence_note": {
+            "type": "string"
+          },
+          "artifact_uri": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "decision": {
+      "enum": [
+        "ADMIT_RESEARCH",
+        "ADMIT_HISTORICAL_DISPLAY",
+        "ADMIT_PUBLIC_DASHBOARD",
+        "ADMIT_DECISION_SUPPORT",
+        "HOLD",
+        "QUARANTINE",
+        "REJECT"
+      ]
+    },
+    "allowed_use": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "RESEARCH_CONTEXT",
+          "EXPLORATORY_ANALYSIS",
+          "HISTORICAL_DISPLAY",
+          "PUBLIC_DASHBOARD",
+          "DECISION_SUPPORT",
+          "MODEL_CONTEXT",
+          "NOT_FOR_USE"
+        ]
+      }
+    },
+    "conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_review_due": {
+      "type": "string",
+      "format": "date"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approver": {
+      "type": "string"
+    },
+    "decision_rationale": {
+      "type": "string"
+    }
+  }
+}
