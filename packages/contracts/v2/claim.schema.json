@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/neisiani531-cyber/iran-internet-radar-v10/blob/main/packages/contracts/v2/claim.schema.json",
+  "title": "Radar Claim Record v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "claim_id",
+    "statement",
+    "claim_type",
+    "scope",
+    "evidence_links",
+    "status",
+    "created_at"
+  ],
+  "properties": {
+    "claim_id": {
+      "type": "string",
+      "pattern": "^CLM-[A-Z0-9][A-Z0-9._-]{2,}$"
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claim_type": {
+      "enum": [
+        "DESCRIPTIVE",
+        "COMPARATIVE",
+        "CAUSAL",
+        "PREDICTIVE",
+        "INTERPRETIVE",
+        "POLICY"
+      ]
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "geography",
+        "time_start",
+        "time_end"
+      ],
+      "properties": {
+        "geography": {
+          "type": "string"
+        },
+        "time_start": {
+          "type": "string",
+          "format": "date"
+        },
+        "time_end": {
+          "type": "string",
+          "format": "date"
+        },
+        "population": {
+          "type": "string"
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "evidence_links": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "observation_id",
+          "relationship"
+        ],
+        "properties": {
+          "observation_id": {
+            "type": "string"
+          },
+          "relationship": {
+            "enum": [
+              "SUPPORTS",
+              "CONTRADICTS",
+              "QUALIFIES",
+              "CONTEXTUALIZES"
+            ]
+          },
+          "weight": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "reasoning": {
+      "type": "string"
+    },
+    "alternative_explanations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "enum": [
+        "DRAFT",
+        "UNDER_REVIEW",
+        "SUPPORTED_WITH_LIMITS",
+        "SUPPORTED",
+        "DISPUTED",
+        "WITHDRAWN"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reviewer": {
+      "type": "string"
+    },
+    "public_wording": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
