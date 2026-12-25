@@ -3,9 +3,9 @@ Date: 2026-12-24
 Target branch: `audit/a08-4-consolidation-20261224`
 
 ## Finding
-The legacy research repository is still accessible as a private GitHub repository: [`neisiani53-create/iran-internet-research`](https://github.com/neisiani53-create/iran-internet-research). It is not merely an old HTML export. Its `main` branch contains 224 tracked files and its latest observed commit is `3a3458742f6b58fc2a9c376001b7c2a1aac44886`.
+A separate private legacy research repository is still accessible. Its audited snapshot contains 224 tracked files. Identifiers and detailed source lineage are retained privately.
 
-The V10 product repository is separate. Its audit branch contained 293 tracked files at the audited commit `4f35f9ac06f01e874a383bce7b98df92109f4034`; its default branch contained 96 files at the time of inspection.
+The V10 product repository is separate and public. Its audit branch contained 293 tracked files at the audited commit `4f35f9ac06f01e874a383bce7b98df92109f4034`; its default branch contained 96 files at the time of inspection.
 
 ## Path-level reconciliation
 
@@ -41,6 +41,6 @@ Do not bulk-copy 222 files or overwrite either repository. Preserve the legacy r
 2. Compare the 224 legacy file paths and their latest contents against the archive inventory, identifying missing or changed files.
 3. Prioritize import of the 16/22/3/8 registers and high-value source/measurement assets, preserving original IDs, statuses, conflicts and provenance.
 4. Keep research-only, unverified and held claims out of decision-grade APIs and dashboard views.
-5. Maintain two-way links from every migrated V10 object to its exact legacy repository path and commit.
+5. Maintain private lineage links from each migrated V10 object to its exact source; public artifacts may expose only explicitly approved references.
 
 No legacy repository file was modified in this audit.
