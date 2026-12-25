@@ -1,34 +1,21 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.0.1",
   "audit_id": "A08.6.7-LEGACY-REPOSITORY-RECONCILIATION",
   "audit_date": "2026-12-24",
   "repositories": [
     {
-      "repository": "neisiani53-create/iran-internet-research",
       "visibility": "PRIVATE",
-      "branch": "main",
-      "head_commit": "3a3458742f6b58fc2a9c376001b7c2a1aac44886",
-      "tracked_files": 224,
-      "role": "LEGACY_RESEARCH_AND_EVIDENCE_SOURCE_OF_TRUTH",
-      "registers": {
-        "sources": 16,
-        "evidence": 22,
-        "claims": 3,
-        "conflicts": 8
-      },
-      "dossiers": 20,
-      "accepted_dossiers": 0,
-      "account_link": "link_6ac8b791d1988191975e9ad2e51cf3bf"
+      "role": "SEPARATE_RESEARCH_SOURCE",
+      "tracked_files": 224
     },
     {
       "repository": "neisiani531-cyber/iran-internet-radar-v10",
-      "visibility": "PRIVATE",
+      "visibility": "PUBLIC",
       "branch": "audit/a08-4-consolidation-20261224",
       "head_commit": "4f35f9ac06f01e874a383bce7b98df92109f4034",
       "tracked_files": 293,
       "role": "V10_PRODUCT_API_DATA_CONTRACTS_AND_DASHBOARD",
-      "default_branch_tracked_files": 96,
-      "account_link": "link_6ac81f46ac208191bed22d79e3fda65b"
+      "default_branch_tracked_files": 96
     }
   ],
   "path_reconciliation": {
@@ -43,10 +30,6 @@
   },
   "legacy_assets": {
     "inventory_html": {
-      "file_id": "file_00000000a70c824383fa129905f108fd",
-      "name": "radar-information-inventory-2026-10-27.html",
-      "sha256": "42fccf1144ad55e6608b07c02a064dd53cd41680fa8e701335b46086e53f8c10",
-      "bytes": 12681822,
       "detail_records": 388,
       "record_types": {
         "DIR": 44,
@@ -59,10 +42,6 @@
       "standalone_tables_outside_details": 10
     },
     "final_audit_html": {
-      "file_id": "file_00000000323081f4a13916f568b9a5c9",
-      "name": "Radar_Final_Data_Audit.html",
-      "sha256": "172b8b73a55f8c28e061c646e04354eae215eb6c1fb6ddf2768fa13f7c50d622",
-      "bytes": 5421797,
       "records": 98,
       "record_types": {
         "numeric_candidates": 51,
@@ -72,12 +51,7 @@
       }
     },
     "cra57_original_pdf": {
-      "file_id": "file_00000000a94c81f494ea8e6ffbc5c3ad",
-      "name": "PDF_HREF.pdf",
-      "sha256": "3ca563e683de5aa30e55ae65b282dabca36d7d63fc63edbad83d6b304bfe0210",
-      "bytes": 2518778,
-      "pages": 28,
-      "recovered_from": "iran_internet_radar_v9.html"
+      "pages": 28
     }
   },
   "governance": {
@@ -88,6 +62,7 @@
       "Migrate source/evidence/claim/conflict registers without dropping IDs or status semantics.",
       "Keep legacy and V10 record IDs linked; never silently collapse duplicate or overlapping indicators.",
       "Only approved/reviewed records may flow into decision-grade views."
-    ]
+    ],
+    "publication_policy": "Private source identifiers and contents must remain in private storage; public files contain aggregate audit findings only."
   }
 }
